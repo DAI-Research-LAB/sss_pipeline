@@ -1,0 +1,3846 @@
+{
+ "selection": {
+  "runs": [
+   "CHONBURI2024",
+   "NBP0505",
+   "NBP1001",
+   "USGS2015"
+  ],
+  "variant": "rms_flat",
+  "filter": "all segments of each run"
+ },
+ "split": {
+  "rule": "int(sha256(segment global_id), 16) mod 10 < 8 -> train, else test",
+  "unit": "segment",
+  "ratio": "8:2"
+ },
+ "preprocessing": {
+  "NBP0505": {
+   "run_id": "0a68ef0f48c83ad9",
+   "pipeline_version": "1.2.0",
+   "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+   "source_sha256": "eff306153151a11908a91fdd669b0c4f22133892833f0b6abcd9c319d6d77c7d"
+  },
+  "NBP1001": {
+   "run_id": "099a77c7692df7cc",
+   "pipeline_version": "1.2.0",
+   "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+   "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad"
+  },
+  "USGS2015": {
+   "run_id": "9b38e19bb53b0878",
+   "pipeline_version": "1.2.0",
+   "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+   "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb"
+  },
+  "CHONBURI2024": {
+   "run_id": "d0c4d9a5060c8468",
+   "pipeline_version": "1.2.0",
+   "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+   "source_sha256": "61096a69ef400bd5eeb7c4ea3645b86bace639202e453f8e6aef7e85997b6252"
+  }
+ },
+ "counts": {
+  "n_samples": 158,
+  "n_datasets": 4,
+  "n_train": 138,
+  "n_test": 20,
+  "shared_segments": 0,
+  "rebuild_identical": true
+ },
+ "samples": [
+  {
+   "global_id": "099a77c7692df7cc/seg_000000/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000000",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000000.png",
+   "sha256": "76180001894e7f1c213e392b7e00479a543364380fd4c777dda32aeaf80f6e5c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000001/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000001",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000001.png",
+   "sha256": "0072e03d3711c034ed01a6039d00fac8928ef1e2048a42db2ce185fc6ad9a020",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000002/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000002",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000002.png",
+   "sha256": "cd9a427ebf0f30ebcc278a214a51d69c85d95f9cdb764c1d9595e1118018c809",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000003/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000003",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000003.png",
+   "sha256": "53084fa068e417e52ff240ac2bcd321dc1c3b3debd9172d7bf0bd78bc89ab157",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000004/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000004",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000004.png",
+   "sha256": "17d0623d1ce6a4acee8767b1e0152f972456b32ba7ec7fc4acce8dbf92172579",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000005/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000005",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000005.png",
+   "sha256": "527f933ae34c21c1e341af2b857b0ae8fc2875bf8b0e3bb6d5a1b2725ca8b186",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000006/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000006",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000006.png",
+   "sha256": "b14fb341aac93a4170b0b6d1705181a75cae9782595c6590de5f8433d067c98e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000007/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000007",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000007.png",
+   "sha256": "435cbc91e22120e9f53efd4b05d5b4469959170f5f5b55284d9abe00a1feb63d",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000008/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000008",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000008.png",
+   "sha256": "1cb413cb6c2f0a56c14c3c0bbe26f9e37701f35e37262a23a6e124a57329a542",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000009/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000009",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000009.png",
+   "sha256": "7f8d16b38a8beebe332dee837a58194235632d41d798bab3c7ece579b06fbcfd",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000010/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000010",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000010.png",
+   "sha256": "9f2a1c551d8959f832a2beae1e42f4705bb98163785fa1703129b4427fe0058f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000011/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000011",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000011.png",
+   "sha256": "a967fa71ef36469e2387dae351dceadf97cdd4092b6312e113736494bc6857a7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000012/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000012",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000012.png",
+   "sha256": "a8f66b449a542e7cf92fde5efa73a4cf2623d24ee3d7a4e0fe08089d2d735725",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000013/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000013",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000013.png",
+   "sha256": "9f93e2f056eb8722b5c2f834b5013697dd1f7568c72543a501d8e808041ca58e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000014/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000014",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000014.png",
+   "sha256": "6c81fe6bce13789fe507a725cd2b533bc024e6239994b8212e2cdaade4921d95",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000015/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000015",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000015.png",
+   "sha256": "852a787e97caa0d2e9d03c9c54a842b7b9d9b1a9f3052e1d772ada9de8f5796d",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "099a77c7692df7cc/seg_000016/rms_flat",
+   "run_id": "099a77c7692df7cc",
+   "segment_id": "seg_000016",
+   "product": "rms_flat",
+   "file": "NBP1001/mosaics/rms_flat/seg_000016.png",
+   "sha256": "6dbefc7daf2063669fe9521318e47ca518538f48145e19e1230f38068195db81",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 74.25,
+    "pings_used": 180,
+    "raster": [
+     595,
+     130
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000000/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000000",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000000.png",
+   "sha256": "6de0f7f2a54b13c4b6b9b8c6a9f0b63ca406e515675a2f16ae33cb1ee76db281",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000001/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000001",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000001.png",
+   "sha256": "baee2ff3bbb0bfb6da1253a641a00b9d4cab783161b4e31c1e34cda291b660a4",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000002/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000002",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000002.png",
+   "sha256": "d3e1182ce27059fbf596a384e06e8a636d79d222f53860e77a0453fd70baa435",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000003/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000003",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000003.png",
+   "sha256": "33ecbd25fc41a429e004f023bebd08983ee2220c5731a6508bc322842fc7a16a",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     307
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000004/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000004",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000004.png",
+   "sha256": "4ebf5e8be87ee887aaeea58e50ebc42ef9da5b60e7a6777acd305683fb1442bd",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000005/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000005",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000005.png",
+   "sha256": "d465fcafec0ce041b05207fbeb1d6332a606f95483c32603aaa7a4c6506444af",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000006/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000006",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000006.png",
+   "sha256": "363660dcf3e21a62c5303fc56667909e44aa94bbbee59e8ae2ce68f1c1aef73f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000007/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000007",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000007.png",
+   "sha256": "7533b8e54484b0ededb5953928a53afeb2228902e7548eaff320e48d7a6d4056",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     301
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000008/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000008",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000008.png",
+   "sha256": "31fdbbeca03686ec110f4291c665dc23cf5496fde04ede8437056934eb102fa0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000009/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000009",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000009.png",
+   "sha256": "456cd6e597197517b9bc7f387a49bfa7c478538e4b48b2afbd65103dafb0be52",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000010/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000010",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000010.png",
+   "sha256": "77dddd20ae905344a54fe13295c0903841b398e123c3820cf11c62be5c2c8dbe",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     306
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000011/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000011",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000011.png",
+   "sha256": "06824722d767676e481166a6308f27df333fe970f45df07d3c5487385ea41aa8",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 149.7830352783203,
+    "pings_used": 180,
+    "raster": [
+     1199,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000012/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000012",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000012.png",
+   "sha256": "3994d0a29c548ed1b659f34de30f339b504516533fab67cd6bc7f22e901dbde6",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 159,
+    "raster": [
+     1599,
+     304
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000013/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000013",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000013.png",
+   "sha256": "7d9b56c1d8353d98eb4d5b65e4e0426fd26bfecf15ece758d496c13faf5f412a",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 170,
+    "raster": [
+     1599,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000014/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000014",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000014.png",
+   "sha256": "928f3904c08a1b5532058fb0e47efdecddcf4b8216a3a5102e95fe89ab7d1075",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 177,
+    "raster": [
+     1599,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000015/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000015",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000015.png",
+   "sha256": "40a4bf35b99053c5a5f91afd5cd0a96fd14821635e948551bd4ad9e8fcfa0b11",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 170,
+    "raster": [
+     1599,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000016/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000016",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000016.png",
+   "sha256": "93ff3f0fa32665b9928a087537753f03810263d19994cd3af9368155120936d5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 162,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000017/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000017",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000017.png",
+   "sha256": "ab7cb96255f1d9f4a1dbe6fe2627e57276bc19e143bdc07b5ecbe3c0eab19d66",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 166,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000018/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000018",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000018.png",
+   "sha256": "3284548737b7faf3d3fade59e4f71706bce01e37ce35242ce1d218a03a7b6876",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 166,
+    "raster": [
+     1599,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000019/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000019",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000019.png",
+   "sha256": "e5c3d6f5a772bd64076b889891934c259880a3cafba353875a8daf99e9e02045",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 156,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000020/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000020",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000020.png",
+   "sha256": "be7cc8641563fe545b1d544b3be1ed9120822a5936dc559e0f8e70e646b47735",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 159,
+    "raster": [
+     1599,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000021/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000021",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000021.png",
+   "sha256": "a212dffdc80c5035ffe58c5be25d7eaa33c409d05cf8e24567b40bac97e0486b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 162,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000022/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000022",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000022.png",
+   "sha256": "5e397b1cc2927437fbb10fdf027c4a5be8ff33ef1983f0bf4aeb513fb763646f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 155,
+    "raster": [
+     1599,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000023/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000023",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000023.png",
+   "sha256": "2a7c3cbe91a14d94c0ad55ff514fd133dc647b64b7c2c520a3f0f90f056517b0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 156,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000024/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000024",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000024.png",
+   "sha256": "fe6b56c9ecf98321d9baf60c9eaf84397bc3bdf7e9b5a530c7251da246eb5223",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 162,
+    "raster": [
+     1599,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000025/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000025",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000025.png",
+   "sha256": "cecd1dd535e0b7b67c2016f82c8cea1c2571aba6c87aab52ef0bd7bd1d093618",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 166,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000026/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000026",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000026.png",
+   "sha256": "5af0e62d479cda9032c237c49425adb33e1a74b1cdcec4900d98f7381c378b7b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 166,
+    "raster": [
+     1599,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000027/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000027",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000027.png",
+   "sha256": "7e7364195c0ca0087edf55a0f90334312977240931c1fe0b9ff74d3eb5793751",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 163,
+    "raster": [
+     1599,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000028/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000028",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000028.png",
+   "sha256": "6284e00d7ee7e8ba831d2404d8d29e8a3f35779206da0f6dcabf9094f50f430b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 159,
+    "raster": [
+     1599,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000029/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000029",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000029.png",
+   "sha256": "0aae4c2f68e45b110abd5e6663b9bf6b0fcdbb2ea1cf81cd46d46958bf64e1e8",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 162,
+    "raster": [
+     1599,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000030/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000030",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000030.png",
+   "sha256": "f1eae30f9552bcbe457d360e402efcf610ec1cc83b8d0c4659100e48c10a0d5a",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 170,
+    "raster": [
+     1599,
+     305
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000031/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000031",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000031.png",
+   "sha256": "ce0cae390cee86ed43a1a543cf07ceefac280afbc41206278cdf76736256992e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 159,
+    "raster": [
+     1599,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000032/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000032",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000032.png",
+   "sha256": "cd227f605d83938b8f479a31e2c1f0dcec4fb586ab5fa79c52f56fcf339d2a52",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 168,
+    "raster": [
+     1599,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000033/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000033",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000033.png",
+   "sha256": "fbc0db866ff033f7354ff1698bf7afd8a9541cd92111f41b6bed4f52231bc79c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 158,
+    "raster": [
+     1599,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000034/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000034",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000034.png",
+   "sha256": "ad61d86a135436b18e6a28121004060b7709137e413e4dece16968c4ce9521ad",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 160,
+    "raster": [
+     1599,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000035/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000035",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000035.png",
+   "sha256": "e0ce5ccdaac210554f4d2b0eb2a287847c5e61a67051b85e6ea850301f7b10ac",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 155,
+    "raster": [
+     1599,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000036/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000036",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000036.png",
+   "sha256": "c37dfd3c8e83120f99c1768697b7dbc0e7e9100c0227ed143e0f576ad6e2ce47",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 152,
+    "raster": [
+     1599,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000037/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000037",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000037.png",
+   "sha256": "0ec618a35dfcaae1e9126dc93af61f9479c87739892b93a54d09979e030b7c5c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 199.79136657714844,
+    "pings_used": 180,
+    "raster": [
+     1599,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000038/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000038",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000038.png",
+   "sha256": "5facd038fa2eedd85ca0820d18abef5d2b7e431812aa501e246629de504ae3d7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000039/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000039",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000039.png",
+   "sha256": "085bde4bb32fdbfce25e7d33a999eefcedc6c705d9a2e2099182bebe97d7c364",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000040/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000040",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000040.png",
+   "sha256": "276deb992e66736bd00952ff08fdfa4507dea273ab61a15d97e485173fe8b5d7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000041/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000041",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000041.png",
+   "sha256": "51ccb97adace546316dc9092cef33fbaa7460254eec8e069ee5c986d7f0449b4",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000042/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000042",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000042.png",
+   "sha256": "a1b74d88bd06599f8def8c8e58c0e130f01fd9e20dcc7a7fc2e53756574fdfd0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000043/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000043",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000043.png",
+   "sha256": "c542b86f410784bbeff5c1d27448d4dbfe61495e532d95d38f8e2c8b08d8747f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000044/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000044",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000044.png",
+   "sha256": "14cffb44e0631202ba882e8526689e9deef8dae3b0cf8ab3ce4d49aeeb5c3321",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     308
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000045/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000045",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000045.png",
+   "sha256": "ed46a88e197b6dffcab916e724dce68073200b5b8af145dad8dcacbb4b4157cf",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000046/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000046",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000046.png",
+   "sha256": "bd2c9fe351915c3bd848cc2b935553bac6740430e7174e947f8959a190ca162f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000047/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000047",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000047.png",
+   "sha256": "20fc67b28b13a2c2935e3d63f8d1e02fc339cca7233931e5d1e3164cc1897761",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000048/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000048",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000048.png",
+   "sha256": "8046c0e17c4f365119bf226b45f758fdb1a4e9e290a0fcf08d912aff5e7fd967",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000049/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000049",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000049.png",
+   "sha256": "9830a05376dcca9e264dffaa226fb79deba25d4050464f90cce3e265145bd7e2",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000050/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000050",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000050.png",
+   "sha256": "e2fe1e4d343c71fd8d437ba9e7ff69c3f0a16649e29853abd2a3f9172249018e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     307
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000051/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000051",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000051.png",
+   "sha256": "061a3c6e7e8bd31b0d8575789e6f531e3094c980a98ab6c74d242ccbf00108c6",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000052/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000052",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000052.png",
+   "sha256": "99f728f908558e6b3231c139f1106f14ff4597c83f7686141365e3182ccfcca5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000053/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000053",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000053.png",
+   "sha256": "3400207e16436d5c9c84b1455ee801a969dd5d1902b22028f8204b3eea7d8eb8",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000054/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000054",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000054.png",
+   "sha256": "941afda8e203850a4ab1eb67a81b9650dd67478fb4ddfd73e5e27e094c7a8f55",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000055/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000055",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000055.png",
+   "sha256": "d36a26f446803d1b53c0816ed16ef7ecea6fdf049c79cf7c88b43038f95aa70e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     310
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000056/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000056",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000056.png",
+   "sha256": "442d92dea5d9a83f35b5af3e9bff55ede1763438c25163fd10461d0fe990e9ee",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000057/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000057",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000057.png",
+   "sha256": "7d2be782d09aaf5f2645397100bf6c883040f7441b1da41a00a34c6dcea96919",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     308
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000058/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000058",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000058.png",
+   "sha256": "c7b92410b3c786e2b7ad5707518b6f5723d9764d5fe3e7ec521b05fb7b77fa20",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     301
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000059/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000059",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000059.png",
+   "sha256": "24d039bcef0921ba8939dc6587156eb71a78d827ee985a9f3a337a227865ed12",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000060/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000060",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000060.png",
+   "sha256": "7ccf18ba72cbd6bd90fede4638502b864f7f73d81089b3f21426fac29c9fcef5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000061/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000061",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000061.png",
+   "sha256": "e6b7b8c683337bca56f1cfe8b260373e98caa05cd1b9f91b32bb68e4d9790933",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000062/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000062",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000062.png",
+   "sha256": "db617dcb2139683533b4fe6bb5fa08c5a21750893d0263499e77d89c2c24feed",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     309
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000063/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000063",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000063.png",
+   "sha256": "b241870d6d4e75f79c05e195729f7d18c7bee8abf6e8ef65e0b74f1289c27259",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     310
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000064/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000064",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000064.png",
+   "sha256": "aea5e881d2eefaeab7a3a2a58b04ca8af4c94310e3580525a2c62b93cd4778be",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     308
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000065/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000065",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000065.png",
+   "sha256": "de61ea794b4d480b3c0ba1982f762a80702beda1edfa62fb70ae7cbcb3a3b0d5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     308
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000066/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000066",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000066.png",
+   "sha256": "3ab61c0bb745aebd05d53f7303d0e14ddac8243ed9c67eb776c7531ed8751fd4",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000067/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000067",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000067.png",
+   "sha256": "6fabcb4be6fa32640aa88b8248ad6459611d6de5e164fc4dadda14f20683760b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     310
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000068/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000068",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000068.png",
+   "sha256": "a2d94ead109fa7e91bbf7b29dc6c29c995e367280a37458414e823a003c71ea5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000069/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000069",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000069.png",
+   "sha256": "b153ad21277516947b4c4feca665e321b96d74bbaee71228e80e37911f2c3318",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     309
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000070/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000070",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000070.png",
+   "sha256": "c94ab059dc45334fa03f2a36d96ab86f68a2fbcab63491625e17c406ed8af6dd",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000071/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000071",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000071.png",
+   "sha256": "32bd27d4b5e3bd5ab1f5b9c9248f113a8e33b825679b4de1906202281bf2c3b5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     309
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000072/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000072",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000072.png",
+   "sha256": "3fae5607602ffdb0b9ce4d18174097576ac1ff452685e3682295c7542a4ed859",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000073/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000073",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000073.png",
+   "sha256": "85d6e951fd3040286329598f585dc58bef99040abf2110f3b3540263e02433cd",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000074/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000074",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000074.png",
+   "sha256": "cad82f15f720553cfdc2e4b0343d8365471463cfe72808d373220852f8326cb0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000075/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000075",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000075.png",
+   "sha256": "cba42fe16bee7c642665509e07cc785b768b14b5a334c096fe858bc423ea22c7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000076/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000076",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000076.png",
+   "sha256": "f337bcf66cc81ea5c5cc122ea4512f2d0b2b098c0b5b63bcf6011c84d05ef64b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 180,
+    "raster": [
+     799,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "0a68ef0f48c83ad9/seg_000077/rms_flat",
+   "run_id": "0a68ef0f48c83ad9",
+   "segment_id": "seg_000077",
+   "product": "rms_flat",
+   "file": "NBP0505/mosaics/rms_flat/seg_000077.png",
+   "sha256": "66e9f94c494c8303ffcc69122654432e57775cdfaa2c237e88a210d47aad72d0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 99.80928039550781,
+    "pings_used": 174,
+    "raster": [
+     799,
+     239
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000000/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000000",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000000.png",
+   "sha256": "abab7e4c784bab868c146671d093f15d80c48803629a75d2f90944d77d535bbb",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000001/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000001",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000001.png",
+   "sha256": "eb79121c6aea23295424e2cd6685c7c28db0b70cb3aff85e99bd095995cb5746",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000002/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000002",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000002.png",
+   "sha256": "323e3539a70c3560679feb309f36da434a01378870b5b7fd5cd6467c974fd686",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000003/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000003",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000003.png",
+   "sha256": "f01faf5724f54770ac327ea8acda98844b183f54e7149b6bbbbf3f4ada92210b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000004/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000004",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000004.png",
+   "sha256": "0e6bb554820c236c19deaeed05847f4d4a7a587d40e09d13ffd2a6c63174771e",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000005/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000005",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000005.png",
+   "sha256": "d9fa22c9aa31e0c7a0a4bd412dd4f92f0a6d627c5e9f728f5e94de8a35c4b402",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000006/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000006",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000006.png",
+   "sha256": "69dbd8277089b12a41763217100a13be00d28d93052a26338061787b9cbbda7c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000007/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000007",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000007.png",
+   "sha256": "ab6374b7b270abf499fdcaf13d9ef69592e9aaa935bfcf8405051f42002146ec",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000008/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000008",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000008.png",
+   "sha256": "c87183e290af7cbd80856fa52536dddd4758c8be201afd4bd1444efb39ab19b8",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000009/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000009",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000009.png",
+   "sha256": "b88c615b203f2e4c77d67fe15bf8d2298ad87143e3432f2c00a20eca49b22529",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000010/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000010",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000010.png",
+   "sha256": "71cb048cfac8cfb757780f1b30eebdca4c013e8c7a275912c1c2a1c7e3665b15",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000011/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000011",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000011.png",
+   "sha256": "b1fa19d80dd31915a47d5f9a73eb321c72ae568c6f62b4e79b7f36cc62caa4dc",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000012/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000012",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000012.png",
+   "sha256": "adc839c104409ab7a86b0700995b56632b0c713763380502eb8cda572ef09e19",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000013/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000013",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000013.png",
+   "sha256": "484acf3fa700d043d488120dc3263d6e8bb047379c73391dbd6d96bb93ae040c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000014/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000014",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000014.png",
+   "sha256": "dd0f398ff6991fd5e6029fe83a5900afdb9091cf73515d1ae41c5182bf5b2615",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000015/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000015",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000015.png",
+   "sha256": "410423deeded2c78d81e97e5076d5f74f464aa01ea2bef76c7f44f6b3b19501c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000016/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000016",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000016.png",
+   "sha256": "6dde8c84d41a2798423c19d2ec3a75002479a6ebacbc15692b5d4cbee63a17d7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000017/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000017",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000017.png",
+   "sha256": "9449364656a20fd4a01b7bb029b466bff134415f0a258170d02b15ae92e2f981",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     308
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000018/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000018",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000018.png",
+   "sha256": "3f47ce4a9044686237e828efb457f51aed6947a1b58e4cb1e2337aeea4b3ad62",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000019/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000019",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000019.png",
+   "sha256": "8cdcec5cf9a6c5dbc4e167938ffb68e80d4394708325365d332030d9a589a9b3",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000020/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000020",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000020.png",
+   "sha256": "749c6a1604f407ed17b19ac5d16afbbedee702039828c744799be84ad155ab66",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000021/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000021",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000021.png",
+   "sha256": "e39e468ee8d9b370e59cc0424426189abf97c68201e856878f28c9160a16d86b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000022/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000022",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000022.png",
+   "sha256": "c9654900b5688649a28ecc4590496aee941cbbd896d86e17885dbc0573d832a2",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000023/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000023",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000023.png",
+   "sha256": "dcd2e0e38dfb989c2872cfcd74a5172ca2d76bd02aa40c89026bf83927c23625",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000024/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000024",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000024.png",
+   "sha256": "e18729ca3c25219a4a9c6df577a37adc10857c4a98c1c0263d5ce1f360c8d929",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000025/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000025",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000025.png",
+   "sha256": "e865644b01f2ae5914ebf77e8428adb928138c5b7ade28dd25c0edc1acaaccd9",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000026/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000026",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000026.png",
+   "sha256": "0c7d49122730468731e6443a062bad34848d2cd12c37d4d540eaea1555b9a688",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000027/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000027",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000027.png",
+   "sha256": "01f3e3abe8b117e438dcdd8402656c6f8d6f2e10e35cdb541a29c8be116fc4a0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     304
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000028/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000028",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000028.png",
+   "sha256": "ea4243cc1ab22ec2c25e562c1e7157f2fc23eaa0ca95a39439d9c89492f0a1df",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000029/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000029",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000029.png",
+   "sha256": "3d937f63904b1dd969e4638bc96d8d1dc7d745367818c10057b89c924f498fdc",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     302
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000030/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000030",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000030.png",
+   "sha256": "cc4dd27653001dcf8a9b5a8afbd5590cab59a00840d6539e5e41292b07a56c76",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000031/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000031",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000031.png",
+   "sha256": "58488a7061a4667dc7cfb388d95e3c702a3bc6569e03f2b9f7cbad12a9707cbb",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000032/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000032",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000032.png",
+   "sha256": "63117770a2dd9de0b98392178dc41b6307c86f3222270ad462f76e229469f9a1",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000033/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000033",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000033.png",
+   "sha256": "d779da39f8eeaed585b8fb6e86d4a3f9c98c11c998848d52b67d65d80e1dbd2c",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000034/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000034",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000034.png",
+   "sha256": "0d3104ce343bad790c443913238310a4d9eecbbe62619c7553890f5295fba97f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000035/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000035",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000035.png",
+   "sha256": "be6302b68f38e7a252318e0a4343e9d5f6f40ba5fb4fd378d1284edca83c35b3",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000036/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000036",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000036.png",
+   "sha256": "37f5fdbbe435ea394601171eb359aa96e4cc0df81a4cdb16adbd96da412ba9c5",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     306
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000037/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000037",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000037.png",
+   "sha256": "93348e8b99a672876ff5fe4f796f44afde2072812dd1754d83e3cf1e8237a5b9",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     307
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000038/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000038",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000038.png",
+   "sha256": "00bf93e4fd63d7dc3a5d06ed9b71e8de5426952b95638ae0211331f79959b864",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000039/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000039",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000039.png",
+   "sha256": "b6dea3ca4caadcdff1ad7c18c2fb19a0ef74e2e0c61e0566ca2f48cacaa133ae",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     303
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000040/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000040",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000040.png",
+   "sha256": "1b93991bf0cddfdeee8b714ca3c79e51e65d67e596a8b3065f9f7c2585fb9760",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     308
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000041/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000041",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000041.png",
+   "sha256": "0da95655562e36f0582449d0a5841d2f2e42241b5d9fef925b6aefac76274cf3",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000042/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000042",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000042.png",
+   "sha256": "8c1b5916fe224586da4c6bd191d06c75ef348324bf9b63772685d90b6e810334",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     305
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000043/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000043",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000043.png",
+   "sha256": "eda89056323f2769eb7efbffd43ea61804e26d54df12b2364dbb443a877dd131",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000044/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000044",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000044.png",
+   "sha256": "3d7bb3e48a6eb16ed2d32f3e503d82689d22fdd6ba5d35b714610e0d87c79490",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+     801,
+     308
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "9b38e19bb53b0878/seg_000045/rms_flat",
+   "run_id": "9b38e19bb53b0878",
+   "segment_id": "seg_000045",
+   "product": "rms_flat",
+   "file": "USGS2015/mosaics/rms_flat/seg_000045.png",
+   "sha256": "b9bd269d75bad419736018d514a13af8fd2b2c45f0958152e397015debf7c9c9",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 82,
+    "raster": [
+     801,
+     93
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000000/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000000",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000000.png",
+   "sha256": "83594d5e08deab4582449f8bff6f1761b287cd5fd147f8fe05aa5c442d2f9267",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000001/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000001",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000001.png",
+   "sha256": "29b3be758ec433a5509fc999a00910bf7dffe77575c546ab1c00da6554676e1b",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000002/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000002",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000002.png",
+   "sha256": "108423c007d43295b9f438ebc786d71430dacbf7c4c50a38912dd526d4db3418",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000003/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000003",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000003.png",
+   "sha256": "2db835839ef89bf6ae89ad0fcbec838ce1970edd2b856a90b4e5deb7fe92e75a",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000004/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000004",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000004.png",
+   "sha256": "37fa6a3d4519c3f83f29df259aaa2bb354fcc1ebe9e756627f53c6740007c176",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000005/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000005",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000005.png",
+   "sha256": "a38028bf257e951cf09751e8470ad3b16ee0fc3b2e766911c1fbe1160c03ee14",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000006/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000006",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000006.png",
+   "sha256": "fcfc8f43e18feaeb66433b93671d72d7344f9b8f508929ad05d2a4ddfb7efb56",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000007/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000007",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000007.png",
+   "sha256": "17c69a27205387d682887379f3a92e893731f4df03db5cbf0a1f1354c8d476cc",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000008/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000008",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000008.png",
+   "sha256": "d9ccea702ed08061bbce8a466c0c97fed47594a01156e57ff26a7df0ea08c6f1",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "test"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000009/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000009",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000009.png",
+   "sha256": "5c0691d857f27fea035ff4f9dbc0559418405d8a1303806bad3b8d63f99b9b45",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000010/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000010",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000010.png",
+   "sha256": "c7efcc8ecb82c65bb470bd52f2384244e16ce3042476d48f64603ace0170edf4",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000011/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000011",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000011.png",
+   "sha256": "1043f6670c1d4b275613933b67914cfb9cd311df3a304d4e955fff5d8afeb7b0",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     302
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000012/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000012",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000012.png",
+   "sha256": "fe587179eb25bec9f5092fadb203a0472f6063958c51e06603f652a5d517cc5a",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000013/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000013",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000013.png",
+   "sha256": "90e041451ddefecac59dffcff0d7f12325447e1ad969b176846bdfdc2372efe7",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000014/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000014",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000014.png",
+   "sha256": "88728be0758443cccd24c622ee98c2b9f49f1c5b4e3f860f6c5a2d3f7924be04",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000015/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000015",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000015.png",
+   "sha256": "77ee33df9e69d4001589a187dab76b359e398b5fb098edbdc34d8f533133267f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 180,
+    "raster": [
+     721,
+     301
+    ]
+   },
+   "split": "train"
+  },
+  {
+   "global_id": "d0c4d9a5060c8468/seg_000016/rms_flat",
+   "run_id": "d0c4d9a5060c8468",
+   "segment_id": "seg_000016",
+   "product": "rms_flat",
+   "file": "CHONBURI2024/mosaics/rms_flat/seg_000016.png",
+   "sha256": "f1f489841e4eecf449b34860d5c1390cc931234ac880544a8a912ccbf8ff427f",
+   "params": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 90.0,
+    "pings_used": 117,
+    "raster": [
+     721,
+     101
+    ]
+   },
+   "split": "train"
+  }
+ ],
+ "manifest_sha256": "678efaee2fbbca98bdb67822aa1a0ce32f0b989df6e43f4d9242669c00257fc9"
+}

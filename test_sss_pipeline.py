@@ -93,6 +93,79 @@ def test_repair_pads_channel_info():
     assert sp.pad_sonar_info(fh, 5) == 1 and len(fh.sonar_info) == 5 and fh.sonar_info[4].k == 3
 
 
+def test_run_id_stable_and_sensitive():
+    import copy
+    sha = "ab" * 32
+    rid = sp.run_identity(sha, sp.CONFIG, None)["run_id"]
+    assert rid == sp.run_identity(sha, copy.deepcopy(sp.CONFIG), None)["run_id"]          # same inputs, same id
+    assert len(rid) == 16 and all(c in "0123456789abcdef" for c in rid)
+    cfg = copy.deepcopy(sp.CONFIG); cfg["segment"]["target_length_m"] = 50.0
+    assert sp.run_identity(sha, cfg, None)["run_id"] != rid                              # config change
+    assert sp.run_identity(sha, sp.CONFIG, 2000)["run_id"] != rid                        # ping limit change
+    assert sp.run_identity("cd" * 32, sp.CONFIG, None)["run_id"] != rid                  # source change
+    assert sp.run_identity(sha, sp.CONFIG, None, version="9.9.9")["run_id"] != rid       # version change
+
+
+def test_resources_shape():
+    c = sp.process_counters()
+    assert c["peak_mb"] > 0 and c["read_mb"] >= 0 and c["written_mb"] >= 0
+
+
+def test_atomic_write_no_partial():
+    import os
+    import tempfile
+    d = tempfile.mkdtemp()
+    p = os.path.join(d, "x.json")
+    try:
+        with sp.atomic(p) as t, open(t, "w") as f:
+            f.write('{"half": ')
+            raise RuntimeError("writer failed partway")
+    except RuntimeError:
+        pass
+    assert not os.path.exists(p) and os.listdir(d) == []          # no final file, no .tmp- left behind
+    sp.write_json(p, {"a": 1})
+    assert sp.json.load(open(p)) == {"a": 1} and os.listdir(d) == ["x.json"]
+
+
+def test_marker_rejects_changed_file():
+    import os
+    import tempfile
+    out = tempfile.mkdtemp()
+    sp.write_json(os.path.join(out, "previews", "seg_000000.json"), {"v": 1})
+    rel = "previews/seg_000000.json"
+    sp.write_json(os.path.join(out, "_progress", "seg_000000.json"),
+                  {"run_id": "r1", "files": {rel: sp.sha256(os.path.join(out, rel))}})
+    assert sp.segment_done(out, "seg_000000", "r1") is not None
+    assert sp.segment_done(out, "seg_000000", "r2") is None          # marker of another run
+    sp.write_json(os.path.join(out, rel), {"v": 2})                    # file changed after the marker
+    assert sp.segment_done(out, "seg_000000", "r1") is None
+
+
+def test_sss_schema_rejects_bad_fields():
+    import copy
+    import json
+    import os
+    import jsonschema
+    schema = json.load(open(os.path.join(os.path.dirname(__file__), "schema", "sss-extension.json"), encoding="utf-8"))
+    ok = {"type": "Feature", "stac_extensions": [schema["$id"]], "assets": {"rms_flat": {"sss:fusion": "rms"}},
+          "properties": {"sss:ping_start": 0, "sss:ping_end": 222, "sss:n_pings": 223, "sss:length_m": 76.1,
+                         "sss:source_sha256": "ab" * 32, "sss:ingestion_class": "standard",
+                         "sss:run_id": "5539fe51817fc5f0", "sss:global_id": "5539fe51817fc5f0/seg_000000"}}
+    v = jsonschema.Draft7Validator(schema)
+    assert v.is_valid(ok)
+    for path, bad in ((("properties", "sss:ingestion_class"), "guessed"), (("properties", "sss:run_id"), "XYZ"),
+                      (("properties", "sss:n_pings"), 0), (("assets", "rms_flat", "sss:fusion"), "median"),
+                      (("properties", "sss:unknown"), 1)):
+        d = copy.deepcopy(ok)
+        tgt = d
+        for k in path[:-1]:
+            tgt = tgt[k]
+        tgt[path[-1]] = bad
+        assert not v.is_valid(d), path
+    d = copy.deepcopy(ok); d["stac_extensions"] = []                 # schema URL must be declared
+    assert not v.is_valid(d)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

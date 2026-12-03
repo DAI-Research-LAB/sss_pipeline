@@ -1,6 +1,7 @@
 {
   "type": "FeatureCollection",
-  "pipeline_version": "1.1.0",
+  "pipeline_version": "1.2.0",
+  "run_id": "0a68ef0f48c83ad9",
   "features": [
     {
       "type": "Feature",
@@ -8271,6 +8272,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000000",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000000",
         "ping_start": 0,
         "ping_end": 222,
         "n_pings": 223,
@@ -8410,6 +8413,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000001",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000001",
         "ping_start": 223,
         "ping_end": 451,
         "n_pings": 229,
@@ -8545,6 +8550,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000002",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000002",
         "ping_start": 452,
         "ping_end": 669,
         "n_pings": 218,
@@ -8680,6 +8687,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000003",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000003",
         "ping_start": 670,
         "ping_end": 883,
         "n_pings": 214,
@@ -8815,6 +8824,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000004",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000004",
         "ping_start": 884,
         "ping_end": 1102,
         "n_pings": 219,
@@ -8950,6 +8961,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000005",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000005",
         "ping_start": 1103,
         "ping_end": 1316,
         "n_pings": 214,
@@ -9081,6 +9094,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000006",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000006",
         "ping_start": 1317,
         "ping_end": 1521,
         "n_pings": 205,
@@ -9220,6 +9235,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000007",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000007",
         "ping_start": 1522,
         "ping_end": 1744,
         "n_pings": 223,
@@ -9371,6 +9388,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000008",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000008",
         "ping_start": 1745,
         "ping_end": 1994,
         "n_pings": 250,
@@ -9510,6 +9529,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000009",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000009",
         "ping_start": 1995,
         "ping_end": 2222,
         "n_pings": 228,
@@ -9641,6 +9662,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000010",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000010",
         "ping_start": 2223,
         "ping_end": 2424,
         "n_pings": 202,
@@ -9768,6 +9791,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000011",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000011",
         "ping_start": 2425,
         "ping_end": 2624,
         "n_pings": 200,
@@ -9903,6 +9928,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000012",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000012",
         "ping_start": 2625,
         "ping_end": 2783,
         "n_pings": 159,
@@ -10042,6 +10069,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000013",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000013",
         "ping_start": 2784,
         "ping_end": 2953,
         "n_pings": 170,
@@ -10185,6 +10214,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000014",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000014",
         "ping_start": 2954,
         "ping_end": 3130,
         "n_pings": 177,
@@ -10324,6 +10355,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000015",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000015",
         "ping_start": 3131,
         "ping_end": 3300,
         "n_pings": 170,
@@ -10459,6 +10492,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000016",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000016",
         "ping_start": 3301,
         "ping_end": 3462,
         "n_pings": 162,
@@ -10594,6 +10629,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000017",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000017",
         "ping_start": 3463,
         "ping_end": 3628,
         "n_pings": 166,
@@ -10729,6 +10766,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000018",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000018",
         "ping_start": 3629,
         "ping_end": 3794,
         "n_pings": 166,
@@ -10860,6 +10899,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000019",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000019",
         "ping_start": 3795,
         "ping_end": 3950,
         "n_pings": 156,
@@ -10991,6 +11032,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000020",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000020",
         "ping_start": 3951,
         "ping_end": 4109,
         "n_pings": 159,
@@ -11126,6 +11169,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000021",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000021",
         "ping_start": 4110,
         "ping_end": 4271,
         "n_pings": 162,
@@ -11257,6 +11302,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000022",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000022",
         "ping_start": 4272,
         "ping_end": 4426,
         "n_pings": 155,
@@ -11388,6 +11435,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000023",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000023",
         "ping_start": 4427,
         "ping_end": 4582,
         "n_pings": 156,
@@ -11523,6 +11572,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000024",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000024",
         "ping_start": 4583,
         "ping_end": 4744,
         "n_pings": 162,
@@ -11658,6 +11709,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000025",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000025",
         "ping_start": 4745,
         "ping_end": 4910,
         "n_pings": 166,
@@ -11793,6 +11846,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000026",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000026",
         "ping_start": 4911,
         "ping_end": 5076,
         "n_pings": 166,
@@ -11928,6 +11983,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000027",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000027",
         "ping_start": 5077,
         "ping_end": 5239,
         "n_pings": 163,
@@ -12059,6 +12116,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000028",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000028",
         "ping_start": 5240,
         "ping_end": 5398,
         "n_pings": 159,
@@ -12194,6 +12253,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000029",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000029",
         "ping_start": 5399,
         "ping_end": 5560,
         "n_pings": 162,
@@ -12333,6 +12394,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000030",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000030",
         "ping_start": 5561,
         "ping_end": 5730,
         "n_pings": 170,
@@ -12468,6 +12531,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000031",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000031",
         "ping_start": 5731,
         "ping_end": 5889,
         "n_pings": 159,
@@ -12603,6 +12668,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000032",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000032",
         "ping_start": 5890,
         "ping_end": 6057,
         "n_pings": 168,
@@ -12738,6 +12805,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000033",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000033",
         "ping_start": 6058,
         "ping_end": 6215,
         "n_pings": 158,
@@ -12873,6 +12942,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000034",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000034",
         "ping_start": 6216,
         "ping_end": 6375,
         "n_pings": 160,
@@ -13004,6 +13075,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000035",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000035",
         "ping_start": 6376,
         "ping_end": 6530,
         "n_pings": 155,
@@ -13135,6 +13208,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000036",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000036",
         "ping_start": 6531,
         "ping_end": 6682,
         "n_pings": 152,
@@ -13266,6 +13341,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000037",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000037",
         "ping_start": 6683,
         "ping_end": 6911,
         "n_pings": 229,
@@ -13401,6 +13478,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000038",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000038",
         "ping_start": 6912,
         "ping_end": 7237,
         "n_pings": 326,
@@ -13544,6 +13623,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000039",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000039",
         "ping_start": 7238,
         "ping_end": 7593,
         "n_pings": 356,
@@ -13691,6 +13772,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000040",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000040",
         "ping_start": 7594,
         "ping_end": 7956,
         "n_pings": 363,
@@ -13834,6 +13917,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000041",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000041",
         "ping_start": 7957,
         "ping_end": 8311,
         "n_pings": 355,
@@ -13977,6 +14062,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000042",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000042",
         "ping_start": 8312,
         "ping_end": 8659,
         "n_pings": 348,
@@ -14108,6 +14195,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000043",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000043",
         "ping_start": 8660,
         "ping_end": 8950,
         "n_pings": 291,
@@ -14283,6 +14372,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000044",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000044",
         "ping_start": 8951,
         "ping_end": 9207,
         "n_pings": 257,
@@ -14462,6 +14553,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000045",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000045",
         "ping_start": 9208,
         "ping_end": 9448,
         "n_pings": 241,
@@ -14601,6 +14694,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000046",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000046",
         "ping_start": 9449,
         "ping_end": 9754,
         "n_pings": 306,
@@ -14736,6 +14831,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000047",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000047",
         "ping_start": 9755,
         "ping_end": 10074,
         "n_pings": 320,
@@ -14871,6 +14968,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000048",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000048",
         "ping_start": 10075,
         "ping_end": 10394,
         "n_pings": 320,
@@ -15010,6 +15109,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000049",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000049",
         "ping_start": 10395,
         "ping_end": 10692,
         "n_pings": 298,
@@ -15185,6 +15286,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000050",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000050",
         "ping_start": 10693,
         "ping_end": 10927,
         "n_pings": 235,
@@ -15324,6 +15427,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000051",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000051",
         "ping_start": 10928,
         "ping_end": 11211,
         "n_pings": 284,
@@ -15491,6 +15596,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000052",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000052",
         "ping_start": 11212,
         "ping_end": 11460,
         "n_pings": 249,
@@ -15662,6 +15769,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000053",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000053",
         "ping_start": 11461,
         "ping_end": 11687,
         "n_pings": 227,
@@ -15813,6 +15922,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000054",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000054",
         "ping_start": 11688,
         "ping_end": 11958,
         "n_pings": 271,
@@ -15972,6 +16083,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000055",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000055",
         "ping_start": 11959,
         "ping_end": 12201,
         "n_pings": 243,
@@ -16119,6 +16232,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000056",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000056",
         "ping_start": 12202,
         "ping_end": 12386,
         "n_pings": 185,
@@ -16274,6 +16389,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000057",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000057",
         "ping_start": 12387,
         "ping_end": 12586,
         "n_pings": 200,
@@ -16437,6 +16554,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000058",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000058",
         "ping_start": 12587,
         "ping_end": 12799,
         "n_pings": 213,
@@ -16608,6 +16727,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000059",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000059",
         "ping_start": 12800,
         "ping_end": 13026,
         "n_pings": 227,
@@ -16775,6 +16896,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000060",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000060",
         "ping_start": 13027,
         "ping_end": 13247,
         "n_pings": 221,
@@ -16946,6 +17069,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000061",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000061",
         "ping_start": 13248,
         "ping_end": 13474,
         "n_pings": 227,
@@ -17125,6 +17250,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000062",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000062",
         "ping_start": 13475,
         "ping_end": 13716,
         "n_pings": 242,
@@ -17296,6 +17423,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000063",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000063",
         "ping_start": 13717,
         "ping_end": 13943,
         "n_pings": 227,
@@ -17467,6 +17596,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000064",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000064",
         "ping_start": 13944,
         "ping_end": 14171,
         "n_pings": 228,
@@ -17638,6 +17769,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000065",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000065",
         "ping_start": 14172,
         "ping_end": 14398,
         "n_pings": 227,
@@ -17813,6 +17946,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000066",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000066",
         "ping_start": 14399,
         "ping_end": 14633,
         "n_pings": 235,
@@ -17988,6 +18123,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000067",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000067",
         "ping_start": 14634,
         "ping_end": 14868,
         "n_pings": 235,
@@ -18159,6 +18296,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000068",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000068",
         "ping_start": 14869,
         "ping_end": 15095,
         "n_pings": 227,
@@ -18330,6 +18469,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000069",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000069",
         "ping_start": 15096,
         "ping_end": 15322,
         "n_pings": 227,
@@ -18501,6 +18642,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000070",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000070",
         "ping_start": 15323,
         "ping_end": 15550,
         "n_pings": 228,
@@ -18676,6 +18819,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000071",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000071",
         "ping_start": 15551,
         "ping_end": 15784,
         "n_pings": 234,
@@ -18847,6 +18992,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000072",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000072",
         "ping_start": 15785,
         "ping_end": 16012,
         "n_pings": 228,
@@ -19018,6 +19165,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000073",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000073",
         "ping_start": 16013,
         "ping_end": 16239,
         "n_pings": 227,
@@ -19193,6 +19342,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000074",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000074",
         "ping_start": 16240,
         "ping_end": 16474,
         "n_pings": 235,
@@ -19364,6 +19515,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000075",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000075",
         "ping_start": 16475,
         "ping_end": 16702,
         "n_pings": 228,
@@ -19535,6 +19688,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000076",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000076",
         "ping_start": 16703,
         "ping_end": 16929,
         "n_pings": 227,
@@ -19678,6 +19833,8 @@
       "properties": {
         "kind": "segment",
         "segment_id": "seg_000077",
+        "run_id": "0a68ef0f48c83ad9",
+        "global_id": "0a68ef0f48c83ad9/seg_000077",
         "ping_start": 16930,
         "ping_end": 17103,
         "n_pings": 174,

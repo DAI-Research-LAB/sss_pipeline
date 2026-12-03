@@ -1,0 +1,346 @@
+{
+  "pings": 13402,
+  "segments": 46,
+  "ingestion": {
+    "source_file": "15CCT03_SSS_150530144700.xtf",
+    "source_bytes": 235876224,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "nav_units": 3,
+    "sonar_name": "Klein 3000",
+    "declared_sonar_channels": 2,
+    "exposed_sonar_info": 2,
+    "class": "standard",
+    "repair": null,
+    "source_modified": false,
+    "checked_utc": "2026-10-26T00:00:00+00:00"
+  },
+  "parse": {
+    "utm_epsg": 32616,
+    "channel_pair": {
+      "port": 0,
+      "stbd": 1,
+      "freq_khz": [
+        0.0,
+        0.0
+      ],
+      "nadir_first": {
+        "port": true,
+        "stbd": false
+      }
+    },
+    "nav_units": 3,
+    "flat_bottom_height": "altitude above seabed, linearly interpolated where not recorded",
+    "altitude_interpolated_pings": 0
+  },
+  "time_start": "2015-05-30 14:47:03.790",
+  "time_end": "2015-05-30 15:17:04.010",
+  "lat_range": [
+    30.37046146773205,
+    30.386180967732617
+  ],
+  "lon_range": [
+    -88.39757903643432,
+    -88.3687658364333
+  ],
+  "depth_range": [
+    0.8567148447036743,
+    1.156826376914978
+  ],
+  "altitude_recorded": 13402,
+  "slant_range_port": [
+    100.0
+  ],
+  "track_length_m": 3442.7633026879303,
+  "sensitivity": [
+    {
+      "setting": "Baseline",
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "segments": 46,
+      "mean_length_m": 74.84268049152908,
+      "median_length_m": 75.94482632607212,
+      "mean_pings": 291.3478260869565,
+      "min_pings": 82,
+      "max_pings": 320
+    },
+    {
+      "setting": "Shorter segments",
+      "target_length_m": 50.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "segments": 68,
+      "mean_length_m": 50.62887209662113,
+      "median_length_m": 51.11743388366341,
+      "mean_pings": 197.08823529411765,
+      "min_pings": 75,
+      "max_pings": 223
+    },
+    {
+      "setting": "Longer segments",
+      "target_length_m": 100.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "segments": 35,
+      "mean_length_m": 98.36466578947719,
+      "median_length_m": 100.83576505757893,
+      "mean_pings": 382.9142857142857,
+      "min_pings": 45,
+      "max_pings": 439
+    },
+    {
+      "setting": "Stricter time gap",
+      "target_length_m": 75.0,
+      "time_gap_s": 5.0,
+      "jump_m": 30.0,
+      "segments": 46,
+      "mean_length_m": 74.84268049152908,
+      "median_length_m": 75.94482632607212,
+      "mean_pings": 291.3478260869565,
+      "min_pings": 82,
+      "max_pings": 320
+    },
+    {
+      "setting": "Looser time gap",
+      "target_length_m": 75.0,
+      "time_gap_s": 20.0,
+      "jump_m": 30.0,
+      "segments": 46,
+      "mean_length_m": 74.84268049152908,
+      "median_length_m": 75.94482632607212,
+      "mean_pings": 291.3478260869565,
+      "min_pings": 82,
+      "max_pings": 320
+    },
+    {
+      "setting": "Stricter jump",
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 15.0,
+      "segments": 46,
+      "mean_length_m": 74.84268049152908,
+      "median_length_m": 75.94482632607212,
+      "mean_pings": 291.3478260869565,
+      "min_pings": 82,
+      "max_pings": 320
+    },
+    {
+      "setting": "Looser jump",
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 60.0,
+      "segments": 46,
+      "mean_length_m": 74.84268049152908,
+      "median_length_m": 75.94482632607212,
+      "mean_pings": 291.3478260869565,
+      "min_pings": 82,
+      "max_pings": 320
+    }
+  ],
+  "lineage": {
+    "features": 47,
+    "segments": 46,
+    "preview_entries": 46,
+    "preview_match": 46,
+    "variants": {
+      "rms_flat": [
+        46,
+        46
+      ],
+      "mean_flat": [
+        46,
+        46
+      ],
+      "distance_flat": [
+        46,
+        46
+      ],
+      "max_flat": [
+        46,
+        46
+      ],
+      "rms_none": [
+        46,
+        46
+      ]
+    },
+    "raw_links": [
+      13402,
+      13402
+    ],
+    "segment_ping_coverage": 13402,
+    "invariants": {
+      "I1_partition": true,
+      "I2_products_resolve": true,
+      "I3_raw_arrays_resolve": true,
+      "I4_source_recorded": true
+    }
+  },
+  "metrics": [
+    {
+      "variant": "preview",
+      "entropy": 6.786474647053081,
+      "contrast_std": 39.67585632613943,
+      "dynamic_range": 157.93478260869566,
+      "average_gradient": 12.491885289584811,
+      "spatial_frequency": 26.325148148306532,
+      "seam_proxy": 18.61276214292364,
+      "coverage": NaN,
+      "overlap_ratio": NaN,
+      "mean_overlap_count": NaN
+    },
+    {
+      "variant": "rms_flat",
+      "entropy": 4.231087261880154,
+      "contrast_std": 165.33775227574947,
+      "dynamic_range": 480.226092373891,
+      "average_gradient": 45.63992373998697,
+      "spatial_frequency": 141.59994417200875,
+      "seam_proxy": 100.14701126433457,
+      "coverage": 0.8592385080748679,
+      "overlap_ratio": 0.999338412607482,
+      "mean_overlap_count": 8.79815956694345
+    },
+    {
+      "variant": "mean_flat",
+      "entropy": 4.029379032296726,
+      "contrast_std": 137.88754949000625,
+      "dynamic_range": 389.03886586996526,
+      "average_gradient": 33.2855189462307,
+      "spatial_frequency": 106.96302216938508,
+      "seam_proxy": 75.65164021728883,
+      "coverage": 0.8592385080748679,
+      "overlap_ratio": 0.999338412607482,
+      "mean_overlap_count": 8.79815956694345
+    },
+    {
+      "variant": "distance_flat",
+      "entropy": 4.029881019690654,
+      "contrast_std": 137.6636198433812,
+      "dynamic_range": 389.119831404273,
+      "average_gradient": 33.27869123852184,
+      "spatial_frequency": 106.8130644419568,
+      "seam_proxy": 75.54564913450605,
+      "coverage": 0.8592385080748679,
+      "overlap_ratio": 0.999338412607482,
+      "mean_overlap_count": 8.79815956694345
+    },
+    {
+      "variant": "max_flat",
+      "entropy": 4.922719848243316,
+      "contrast_std": 306.2864538594929,
+      "dynamic_range": 992.1199999999992,
+      "average_gradient": 111.79160702108804,
+      "spatial_frequency": 340.04245545807623,
+      "seam_proxy": 240.44962602862043,
+      "coverage": 0.8592385080748679,
+      "overlap_ratio": 0.999338412607482,
+      "mean_overlap_count": 8.79815956694345
+    },
+    {
+      "variant": "rms_none",
+      "entropy": 4.022700566523632,
+      "contrast_std": 172.30775885646963,
+      "dynamic_range": 480.04048843099713,
+      "average_gradient": 44.27349953829356,
+      "spatial_frequency": 145.91527236258466,
+      "seam_proxy": 103.1928523096884,
+      "coverage": 1.0,
+      "overlap_ratio": 1.0,
+      "mean_overlap_count": 7.484983135268494
+    }
+  ],
+  "xml_paths": {
+    "dataset_mgds.xml": 71,
+    "sss_extended.xml": 53
+  },
+  "stitch_geometry": {
+    "pixel_m": 0.25,
+    "fallback_range_m": 75.0,
+    "sample_stride": 2,
+    "target_max_pings": 180,
+    "max_raster": 9000,
+    "slant_range_mode": "flat",
+    "fusion": "rms",
+    "range_m": 100.0,
+    "pings_used": 180,
+    "raster": [
+      801,
+      304
+    ]
+  },
+  "segment_examples": {
+    "seg_000000": {
+      "ping_start": 0,
+      "ping_end": 299,
+      "n_pings": 300,
+      "time_start": "2015-05-30 14:47:03.790000",
+      "time_end": "2015-05-30 14:47:43.960000",
+      "length_m": 75.875
+    },
+    "seg_000023": {
+      "ping_start": 6821,
+      "ping_end": 7118,
+      "n_pings": 298,
+      "time_start": "2015-05-30 15:02:20.090000",
+      "time_end": "2015-05-30 15:03:00",
+      "length_m": 75.547
+    },
+    "seg_000045": {
+      "ping_start": 13320,
+      "ping_end": 13401,
+      "n_pings": 82,
+      "time_start": "2015-05-30 15:16:53.130000",
+      "time_end": "2015-05-30 15:17:04.010000",
+      "length_m": 23.22
+    }
+  },
+  "chain": {
+    "product": {
+      "global_id": "9b38e19bb53b0878/seg_000014/rms_flat",
+      "file": "mosaics/rms_flat/seg_000014.png",
+      "sha256": "dd0f398ff6991fd5e6029fe83a5900afdb9091cf73515d1ae41c5182bf5b2615",
+      "params": {
+        "slant_range_mode": "flat",
+        "fusion": "rms",
+        "pixel_m": 0.25,
+        "sample_stride": 2
+      }
+    },
+    "segment": {
+      "id": "seg_000014",
+      "global_id": "9b38e19bb53b0878/seg_000014",
+      "ping_start": 4156,
+      "ping_end": 4445,
+      "n_pings": 290,
+      "time_start": "2015-05-30 14:56:22.090000",
+      "time_end": "2015-05-30 14:57:00.910000",
+      "segmentation": {
+        "target_length_m": 75.0,
+        "time_gap_s": 10.0,
+        "jump_m": 30.0,
+        "stall_eps_m": 0.02,
+        "stall_max_run": 400,
+        "max_pings": 2000,
+        "decimate_m": 2.0
+      }
+    },
+    "raw_arrays": {
+      "count": 290,
+      "first": "raw_arrays/ping_004156.npy",
+      "last": "raw_arrays/ping_004445.npy",
+      "all_exist": true
+    },
+    "source": {
+      "file": "15CCT03_SSS_150530144700.xtf",
+      "sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+      "ingestion_class": "standard"
+    },
+    "run": {
+      "run_id": "9b38e19bb53b0878",
+      "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+      "pipeline_version": "1.2.0"
+    },
+    "stac_item": "stac/seg_000014/seg_000014.json"
+  }
+}

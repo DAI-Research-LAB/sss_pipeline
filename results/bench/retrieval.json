@@ -1,0 +1,373 @@
+{
+ "repeat": 50,
+ "seed": 0,
+ "synthetic_base": "NBP0505",
+ "python": "3.11.14",
+ "sqlite": "3.51.0",
+ "indexes": {
+  "NBP0505": {
+   "n_segments": 78,
+   "synthetic": false,
+   "geojson": {
+    "load_ms": 212.41,
+    "size_mb": 0.15,
+    "by_id": {
+     "median_ms": 0.0004,
+     "p95_ms": 0.0008
+    },
+    "bbox": {
+     "median_ms": 0.0067,
+     "p95_ms": 0.0088
+    },
+    "time": {
+     "median_ms": 0.0044,
+     "p95_ms": 0.0064
+    },
+    "product_discovery": {
+     "median_ms": 0.001,
+     "p95_ms": 0.0016
+    },
+    "lineage_traversal": {
+     "median_ms": 10.299,
+     "p95_ms": 15.8683
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 1.7,
+    "size_mb": 1.41,
+    "by_id": {
+     "median_ms": 0.0597,
+     "p95_ms": 0.0694
+    },
+    "bbox": {
+     "median_ms": 0.0785,
+     "p95_ms": 0.1017
+    },
+    "time": {
+     "median_ms": 0.0861,
+     "p95_ms": 0.1173
+    },
+    "product_discovery": {
+     "median_ms": 0.0648,
+     "p95_ms": 0.094
+    },
+    "lineage_traversal": {
+     "median_ms": 10.8552,
+     "p95_ms": 17.1696
+    }
+   }
+  },
+  "NBP1001": {
+   "n_segments": 17,
+   "synthetic": false,
+   "geojson": {
+    "load_ms": 89.35,
+    "size_mb": 0.03,
+    "by_id": {
+     "median_ms": 0.0003,
+     "p95_ms": 0.0006
+    },
+    "bbox": {
+     "median_ms": 0.0062,
+     "p95_ms": 0.0065
+    },
+    "time": {
+     "median_ms": 0.0041,
+     "p95_ms": 0.0042
+    },
+    "product_discovery": {
+     "median_ms": 0.0008,
+     "p95_ms": 0.0012
+    },
+    "lineage_traversal": {
+     "median_ms": 25.5946,
+     "p95_ms": 30.7623
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 2.04,
+    "size_mb": 0.79,
+    "by_id": {
+     "median_ms": 0.0603,
+     "p95_ms": 0.081
+    },
+    "bbox": {
+     "median_ms": 0.0736,
+     "p95_ms": 0.0941
+    },
+    "time": {
+     "median_ms": 0.0799,
+     "p95_ms": 0.1353
+    },
+    "product_discovery": {
+     "median_ms": 0.0664,
+     "p95_ms": 0.0737
+    },
+    "lineage_traversal": {
+     "median_ms": 25.9526,
+     "p95_ms": 30.1927
+    }
+   }
+  },
+  "USGS2015": {
+   "n_segments": 46,
+   "synthetic": false,
+   "geojson": {
+    "load_ms": 97.08,
+    "size_mb": 0.09,
+    "by_id": {
+     "median_ms": 0.0004,
+     "p95_ms": 0.0006
+    },
+    "bbox": {
+     "median_ms": 0.0061,
+     "p95_ms": 0.0064
+    },
+    "time": {
+     "median_ms": 0.0042,
+     "p95_ms": 0.0044
+    },
+    "product_discovery": {
+     "median_ms": 0.0009,
+     "p95_ms": 0.0012
+    },
+    "lineage_traversal": {
+     "median_ms": 13.1794,
+     "p95_ms": 15.138
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 1.52,
+    "size_mb": 1.13,
+    "by_id": {
+     "median_ms": 0.0606,
+     "p95_ms": 0.1004
+    },
+    "bbox": {
+     "median_ms": 0.0741,
+     "p95_ms": 0.1025
+    },
+    "time": {
+     "median_ms": 0.0848,
+     "p95_ms": 0.09
+    },
+    "product_discovery": {
+     "median_ms": 0.0664,
+     "p95_ms": 0.0971
+    },
+    "lineage_traversal": {
+     "median_ms": 13.4043,
+     "p95_ms": 16.0539
+    }
+   }
+  },
+  "CHONBURI2024": {
+   "n_segments": 17,
+   "synthetic": false,
+   "geojson": {
+    "load_ms": 42.14,
+    "size_mb": 0.04,
+    "by_id": {
+     "median_ms": 0.0003,
+     "p95_ms": 0.0006
+    },
+    "bbox": {
+     "median_ms": 0.0063,
+     "p95_ms": 0.0069
+    },
+    "time": {
+     "median_ms": 0.0039,
+     "p95_ms": 0.0044
+    },
+    "product_discovery": {
+     "median_ms": 0.0008,
+     "p95_ms": 0.0015
+    },
+    "lineage_traversal": {
+     "median_ms": 11.8354,
+     "p95_ms": 16.7379
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 2.71,
+    "size_mb": 0.42,
+    "by_id": {
+     "median_ms": 0.0591,
+     "p95_ms": 0.0672
+    },
+    "bbox": {
+     "median_ms": 0.0769,
+     "p95_ms": 0.0972
+    },
+    "time": {
+     "median_ms": 0.0791,
+     "p95_ms": 0.0999
+    },
+    "product_discovery": {
+     "median_ms": 0.0659,
+     "p95_ms": 0.0855
+    },
+    "lineage_traversal": {
+     "median_ms": 12.502,
+     "p95_ms": 18.339
+    }
+   }
+  },
+  "1000": {
+   "n_segments": 1000,
+   "synthetic": true,
+   "geojson": {
+    "load_ms": 200.65,
+    "size_mb": 2.06,
+    "by_id": {
+     "median_ms": 0.0006,
+     "p95_ms": 0.001
+    },
+    "bbox": {
+     "median_ms": 0.0107,
+     "p95_ms": 0.0116
+    },
+    "time": {
+     "median_ms": 0.0055,
+     "p95_ms": 0.0071
+    },
+    "product_discovery": {
+     "median_ms": 0.0011,
+     "p95_ms": 0.0014
+    },
+    "lineage_traversal": {
+     "median_ms": 9.6088,
+     "p95_ms": 14.1987
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 1.79,
+    "size_mb": 2.06,
+    "by_id": {
+     "median_ms": 0.0662,
+     "p95_ms": 0.0811
+    },
+    "bbox": {
+     "median_ms": 0.0818,
+     "p95_ms": 0.1562
+    },
+    "time": {
+     "median_ms": 0.0923,
+     "p95_ms": 0.1322
+    },
+    "product_discovery": {
+     "median_ms": 0.0704,
+     "p95_ms": 0.1114
+    },
+    "lineage_traversal": {
+     "median_ms": 9.7926,
+     "p95_ms": 14.5425
+    }
+   }
+  },
+  "10000": {
+   "n_segments": 10000,
+   "synthetic": true,
+   "geojson": {
+    "load_ms": 845.68,
+    "size_mb": 20.79,
+    "by_id": {
+     "median_ms": 0.0008,
+     "p95_ms": 0.0013
+    },
+    "bbox": {
+     "median_ms": 0.0434,
+     "p95_ms": 0.0645
+    },
+    "time": {
+     "median_ms": 0.0114,
+     "p95_ms": 0.0123
+    },
+    "product_discovery": {
+     "median_ms": 0.0017,
+     "p95_ms": 0.0026
+    },
+    "lineage_traversal": {
+     "median_ms": 11.0153,
+     "p95_ms": 27.6982
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 3.35,
+    "size_mb": 8.21,
+    "by_id": {
+     "median_ms": 0.0706,
+     "p95_ms": 0.0915
+    },
+    "bbox": {
+     "median_ms": 0.1013,
+     "p95_ms": 0.1682
+    },
+    "time": {
+     "median_ms": 0.1114,
+     "p95_ms": 0.1438
+    },
+    "product_discovery": {
+     "median_ms": 0.0772,
+     "p95_ms": 0.1179
+    },
+    "lineage_traversal": {
+     "median_ms": 10.6236,
+     "p95_ms": 17.5105
+    }
+   }
+  },
+  "100000": {
+   "n_segments": 100000,
+   "synthetic": true,
+   "geojson": {
+    "load_ms": 8108.1,
+    "size_mb": 213.49,
+    "by_id": {
+     "median_ms": 0.0008,
+     "p95_ms": 0.0013
+    },
+    "bbox": {
+     "median_ms": 0.3257,
+     "p95_ms": 0.4808
+    },
+    "time": {
+     "median_ms": 0.0539,
+     "p95_ms": 0.063
+    },
+    "product_discovery": {
+     "median_ms": 0.0017,
+     "p95_ms": 0.0024
+    },
+    "lineage_traversal": {
+     "median_ms": 10.7094,
+     "p95_ms": 15.761
+    }
+   },
+   "sqlite_rtree": {
+    "load_ms": 1.66,
+    "size_mb": 70.1,
+    "by_id": {
+     "median_ms": 0.0765,
+     "p95_ms": 0.0955
+    },
+    "bbox": {
+     "median_ms": 0.1177,
+     "p95_ms": 0.1782
+    },
+    "time": {
+     "median_ms": 0.1347,
+     "p95_ms": 0.1968
+    },
+    "product_discovery": {
+     "median_ms": 0.0812,
+     "p95_ms": 0.1214
+    },
+    "lineage_traversal": {
+     "median_ms": 10.3646,
+     "p95_ms": 15.9637
+    }
+   }
+  }
+ }
+}

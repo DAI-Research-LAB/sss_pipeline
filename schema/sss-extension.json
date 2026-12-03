@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/DAI-Research-LAB/sss_pipeline/v1.2.0/schema/sss-extension.json",
+  "title": "Side-scan sonar (sss) Extension",
+  "description": "STAC fields of the segment-indexed side-scan sonar data model: ingestion provenance and processing identity on Collections, segment lineage on Items, and generation parameters on product Assets.",
+  "oneOf": [
+    {
+      "$comment": "Item: one acquisition-aware segment",
+      "allOf": [
+        {
+          "type": "object",
+          "required": ["type", "properties", "assets"],
+          "properties": {
+            "type": {"const": "Feature"},
+            "properties": {
+              "allOf": [
+                {"required": ["sss:ping_start", "sss:ping_end", "sss:n_pings", "sss:length_m", "sss:source_sha256",
+                              "sss:ingestion_class", "sss:run_id", "sss:global_id"]},
+                {"$ref": "#/definitions/fields"}
+              ]
+            },
+            "assets": {"type": "object", "additionalProperties": {"$ref": "#/definitions/fields"}}
+          }
+        },
+        {"$ref": "#/definitions/stac_extensions"}
+      ]
+    },
+    {
+      "$comment": "Collection: one processing run of one source file",
+      "allOf": [
+        {
+          "type": "object",
+          "required": ["type", "sss:ingestion", "sss:channel_pair", "sss:segmentation", "sss:pipeline_version",
+                       "sss:run_id", "sss:config_sha256"],
+          "properties": {"type": {"const": "Collection"}}
+        },
+        {"$ref": "#/definitions/fields"},
+        {"$ref": "#/definitions/stac_extensions"}
+      ]
+    }
+  ],
+  "definitions": {
+    "stac_extensions": {
+      "type": "object",
+      "required": ["stac_extensions"],
+      "properties": {
+        "stac_extensions": {
+          "type": "array",
+          "contains": {"const": "https://raw.githubusercontent.com/DAI-Research-LAB/sss_pipeline/v1.2.0/schema/sss-extension.json"}
+        }
+      }
+    },
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "ingestion_class": {"type": "string", "enum": ["standard", "repaired", "unsupported"]},
+    "fields": {
+      "type": "object",
+      "properties": {
+        "sss:ingestion": {
+          "description": "How the source XTF file was read: its identity, the header facts checked by the preflight, and the ingestion class with any parser-side repair. The source file is never modified.",
+          "type": "object",
+          "required": ["source_file", "source_bytes", "source_sha256", "class", "source_modified"],
+          "properties": {
+            "source_file": {"type": "string"},
+            "source_bytes": {"type": "integer", "minimum": 0, "description": "Size of the source file in bytes"},
+            "source_sha256": {"$ref": "#/definitions/sha256"},
+            "nav_units": {"type": "integer", "description": "XTF file header NavUnits code (0 projected metres, 3 geographic degrees)"},
+            "sonar_name": {"type": "string"},
+            "declared_sonar_channels": {"type": "integer", "minimum": 0},
+            "exposed_sonar_info": {"type": "integer", "minimum": 0},
+            "class": {"$ref": "#/definitions/ingestion_class"},
+            "repair": {"type": ["object", "null"], "description": "Parser-side repair applied in memory, or null"},
+            "reason": {"type": "string", "description": "Why the file is unsupported"},
+            "source_modified": {"const": false},
+            "checked_utc": {"type": "string", "format": "date-time"}
+          }
+        },
+        "sss:channel_pair": {
+          "description": "Sonar channels used as port and starboard, with their frequencies and the detected nadir side.",
+          "type": "object",
+          "required": ["port", "stbd"],
+          "properties": {
+            "port": {"type": "integer", "minimum": 0},
+            "stbd": {"type": "integer", "minimum": 0},
+            "freq_khz": {"type": "array", "items": {"type": "number", "minimum": 0}, "description": "Channel frequencies in kHz"},
+            "nadir_first": {"type": "object", "additionalProperties": {"type": "boolean"}}
+          }
+        },
+        "sss:segmentation": {
+          "description": "Parameters of the acquisition-aware segmentation (Algorithm 1).",
+          "type": "object",
+          "required": ["target_length_m", "time_gap_s", "jump_m", "stall_eps_m", "stall_max_run", "max_pings"],
+          "properties": {
+            "target_length_m": {"type": "number", "exclusiveMinimum": 0, "description": "Target along-track segment length in metres"},
+            "time_gap_s": {"type": "number", "minimum": 0, "description": "Time gap in seconds that starts a new segment"},
+            "jump_m": {"type": "number", "minimum": 0, "description": "Position jump in metres that starts a new segment"},
+            "stall_eps_m": {"type": "number", "minimum": 0, "description": "Movement in metres below which a ping counts as stalled"},
+            "stall_max_run": {"type": "integer", "minimum": 1, "description": "Consecutive stalled pings that end a segment"},
+            "max_pings": {"type": "integer", "minimum": 1, "description": "Maximum pings per segment"},
+            "decimate_m": {"type": "number", "minimum": 0, "description": "Spacing in metres of the stored segment geometry"}
+          }
+        },
+        "sss:pipeline_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "sss:run_id": {
+          "description": "First 16 hex digits of SHA-256(source SHA-256, canonical configuration, pipeline version).",
+          "type": "string", "pattern": "^[0-9a-f]{16}$"
+        },
+        "sss:config_sha256": {"$ref": "#/definitions/sha256"},
+        "sss:global_id": {
+          "description": "run_id/segment for a segment, run_id/segment/variant for a product.",
+          "type": "string", "pattern": "^[0-9a-f]{16}/seg_[0-9]{6}(/[a-z0-9_]+)?$"
+        },
+        "sss:ping_start": {"type": "integer", "minimum": 0, "description": "First ping of the segment (row of the ping table)"},
+        "sss:ping_end": {"type": "integer", "minimum": 0, "description": "Last ping of the segment, inclusive"},
+        "sss:n_pings": {"type": "integer", "minimum": 1},
+        "sss:length_m": {"type": "number", "minimum": 0, "description": "Along-track length in metres"},
+        "sss:source_sha256": {"$ref": "#/definitions/sha256"},
+        "sss:ingestion_class": {"$ref": "#/definitions/ingestion_class"},
+        "sss:slant_range_mode": {"type": "string", "enum": ["none", "flat"], "description": "Slant-range handling: none, or flat-bottom correction"},
+        "sss:fusion": {"type": "string", "enum": ["rms", "mean", "max", "distance"], "description": "Rule that fuses overlapping samples in a cell"},
+        "sss:pixel_m": {"type": "number", "exclusiveMinimum": 0, "description": "Cell size in metres"},
+        "sss:range_m": {"type": "number", "exclusiveMinimum": 0, "description": "Maximum across-track range in metres"}
+      },
+      "patternProperties": {"^(?!sss:)": {}},
+      "additionalProperties": false
+    }
+  }
+}

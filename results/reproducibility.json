@@ -1,42 +1,90 @@
 {
   "NBP0505": {
+    "run_id_identical": true,
     "outputs_identical": true,
     "products_identical": true,
     "timings_run_s": {
-      "1_preflight": 0.47,
-      "2_parse": 42.0,
-      "4_segment": 0.06,
-      "3_metadata": 0.01,
-      "5-7_products_metrics": 398.77,
-      "8_viewer": 11.98
+      "1_preflight": 15.17,
+      "2_parse": 1577.6,
+      "4_segment": 0.5,
+      "3_metadata": 3.48,
+      "5-7_products_metrics": 789.88,
+      "8_viewer": 101.82
     },
     "timings_repeat_s": {
-      "1_preflight": 0.52,
-      "2_parse": 25.62,
+      "1_preflight": 0.36,
+      "2_parse": 37.7,
       "4_segment": 0.04,
       "3_metadata": 0.01,
-      "5-7_products_metrics": 214.13,
-      "8_viewer": 11.45
-    }
+      "5-7_products_metrics": 227.46,
+      "8_viewer": 8.73
+    },
+    "repeat_storage": "internal NVMe SSD (run: workspace hard disk)"
   },
   "NBP1001": {
+    "run_id_identical": true,
     "outputs_identical": true,
     "products_identical": true,
     "timings_run_s": {
-      "1_preflight": 0.51,
-      "2_parse": 14.9,
-      "4_segment": 0.03,
-      "3_metadata": 0.01,
-      "5-7_products_metrics": 96.95,
-      "8_viewer": 2.01
+      "1_preflight": 10.18,
+      "2_parse": 100.49,
+      "4_segment": 0.02,
+      "3_metadata": 1.53,
+      "5-7_products_metrics": 104.61,
+      "8_viewer": 2.17
     },
     "timings_repeat_s": {
-      "1_preflight": 0.52,
-      "2_parse": 23.66,
+      "1_preflight": 0.34,
+      "2_parse": 18.38,
+      "4_segment": 0.02,
+      "3_metadata": 0.01,
+      "5-7_products_metrics": 88.99,
+      "8_viewer": 1.47
+    },
+    "repeat_storage": "internal NVMe SSD (run: workspace hard disk)"
+  },
+  "USGS2015": {
+    "run_id_identical": true,
+    "outputs_identical": true,
+    "products_identical": true,
+    "timings_run_s": {
+      "1_preflight": 12.11,
+      "2_parse": 225.1,
       "4_segment": 0.03,
       "3_metadata": 0.01,
-      "5-7_products_metrics": 152.19,
-      "8_viewer": 4.92
-    }
+      "5-7_products_metrics": 202.65,
+      "8_viewer": 8.04
+    },
+    "timings_repeat_s": {
+      "1_preflight": 0.59,
+      "2_parse": 23.94,
+      "4_segment": 0.03,
+      "3_metadata": 0.01,
+      "5-7_products_metrics": 177.14,
+      "8_viewer": 4.78
+    },
+    "repeat_storage": "internal NVMe SSD (run: workspace hard disk)"
+  },
+  "CHONBURI2024": {
+    "run_id_identical": true,
+    "outputs_identical": true,
+    "products_identical": true,
+    "timings_run_s": {
+      "1_preflight": 5.97,
+      "2_parse": 33.49,
+      "4_segment": 0.01,
+      "3_metadata": 0.01,
+      "5-7_products_metrics": 66.51,
+      "8_viewer": 1.94
+    },
+    "timings_repeat_s": {
+      "1_preflight": 0.57,
+      "2_parse": 9.42,
+      "4_segment": 0.01,
+      "3_metadata": 0.01,
+      "5-7_products_metrics": 62.59,
+      "8_viewer": 1.8
+    },
+    "repeat_storage": "internal NVMe SSD (run: workspace hard disk)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "pipeline_version": "1.1.0",
+  "pipeline_version": "1.2.0",
   "started_utc": "2026-10-26T00:00:00+00:00",
   "config": {
     "segment": {
@@ -97,6 +97,9 @@
     "source_modified": false,
     "checked_utc": "2026-10-26T00:00:00+00:00"
   },
+  "run_id": "099a77c7692df7cc",
+  "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+  "status": "complete",
   "parse": {
     "utm_epsg": 32720,
     "channel_pair": {
@@ -117,21 +120,86 @@
   },
   "outputs_sha256": {
     "pings.csv": "6f016472d65e8cadc8ff096291b031f6ace978b8913bd92ba71c9f1d3df16d5f",
-    "sss_index.geojson": "d62e984eefa2324574d446e041da6537ab7c19eb63529a2d3fa4056cfae0a573",
-    "segment_preview_manifest.json": "ca1370a70fef3383e1c8867ade6b14f90a2f876543d7d22557324eff6acfed96",
-    "segment_mosaic_manifest.json": "d59137cd2568fe9411efa8b0d875cbf1bb46a9ff68ca43f34653d35227c84383",
+    "sss_index.geojson": "32c45f2b69414d66e0737e8ea8edd193fb3bef71e3a0aab2b07c0e12ee770766",
+    "segment_preview_manifest.json": "762a0a01fde496465763988fd3bcd2b0d9f3e9986baa3f0d92ead87ca481288d",
+    "segment_mosaic_manifest.json": "b5e3d9780412813fdd7c7ae0787b04d1f6fdb89a7aa8b003eb017fd2bcd2ff8c",
     "metadata/dataset_mgds.xml": "0ae5953929cae07d1642717cdc1cdba40edde1cc7ff6f9edf1a6889808582415",
-    "metadata/sss_extended.xml": "2ffdc2beccf353660c47fa9c2aedbce8b586db344ec7b371ac3db5fb4beebbea",
+    "metadata/sss_extended.xml": "67b1813a331af82c2d4d75521e6b29094ee30c78f9ec590e14d68fd9ed5e5b09",
     "metrics_summary.csv": "418908d388f89e898ba61972e5758793a9e17db736bd2e26b86d2a203870586b"
   },
   "products_tree_sha256": "15fa9f90d1221f1bec4975e2462cb69c2bfb1637912f91ed6354c50055bd2fde",
   "timings_s": {
-    "1_preflight": 0.51,
-    "2_parse": 14.9,
-    "4_segment": 0.03,
-    "3_metadata": 0.01,
-    "5-7_products_metrics": 96.95,
-    "8_viewer": 2.01
+    "1_preflight": 10.18,
+    "2_parse": 100.49,
+    "4_segment": 0.02,
+    "3_metadata": 1.53,
+    "5-7_products_metrics": 104.61,
+    "8_viewer": 2.17
   },
+  "resources": {
+    "1_preflight": {
+      "time_s": 10.18,
+      "peak_working_set_mb": 94.8,
+      "read_mb": 140.7,
+      "written_mb": 0.0
+    },
+    "2_parse": {
+      "time_s": 100.49,
+      "peak_working_set_mb": 137.9,
+      "read_mb": 140.9,
+      "written_mb": 173.8
+    },
+    "4_segment": {
+      "time_s": 0.02,
+      "peak_working_set_mb": 137.9,
+      "read_mb": 0.0,
+      "written_mb": 0.0
+    },
+    "3_metadata": {
+      "time_s": 1.53,
+      "peak_working_set_mb": 137.9,
+      "read_mb": 0.0,
+      "written_mb": 0.0
+    },
+    "5-7_products_metrics": {
+      "time_s": 104.61,
+      "peak_working_set_mb": 199.2,
+      "read_mb": 576.1,
+      "written_mb": 126.6
+    },
+    "8_viewer": {
+      "time_s": 2.17,
+      "peak_working_set_mb": 199.2,
+      "read_mb": 15.9,
+      "written_mb": 1.7
+    }
+  },
+  "quality_checks": [
+    {
+      "check": "preflight",
+      "result": "pass",
+      "detail": "repaired"
+    },
+    {
+      "check": "lineage",
+      "result": "pass",
+      "detail": {
+        "I1_partition": true,
+        "I2_products_resolve": true,
+        "I3_raw_arrays_resolve": true,
+        "I4_source_recorded": true
+      }
+    },
+    {
+      "check": "viewer",
+      "result": "pass",
+      "detail": "every product file exists"
+    },
+    {
+      "check": "stac",
+      "result": "pass",
+      "detail": "17 of 17 Items and the Collection valid against STAC 1.1.0 core, file and sss schemas"
+    }
+  ],
   "finished_utc": "2026-10-26T00:00:00+00:00"
 }

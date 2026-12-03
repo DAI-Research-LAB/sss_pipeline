@@ -1,0 +1,21 @@
+{
+  "same_inputs_same_id": true,
+  "same_inputs_same_outputs": true,
+  "changed_config_new_id": true,
+  "changed_config_no_shared_global_ids": true,
+  "ids": {
+    "A1": "5539fe51817fc5f0",
+    "A2": "5539fe51817fc5f0",
+    "B_target_length_50m": "082f4e859b2d50ec"
+  },
+  "config_sha256": {
+    "A": "242a45715d4a669907f49b351fadf291edbcfe845978f406c8bf952f303da648",
+    "B": "5174dbc4c236390a87863dfe2a3df258238243df17cc068916e9cf555f6c1409"
+  },
+  "segments": {
+    "A": 10,
+    "B": 14
+  },
+  "max_pings": 2000,
+  "pass": true
+}

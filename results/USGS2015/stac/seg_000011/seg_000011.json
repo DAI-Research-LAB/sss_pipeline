@@ -1,0 +1,290 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://raw.githubusercontent.com/DAI-Research-LAB/sss_pipeline/v1.2.0/schema/sss-extension.json"
+  ],
+  "id": "seg_000011",
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        -88.39152655310079,
+        30.373706917732175
+      ],
+      [
+        -88.39149308643408,
+        30.373726467732187
+      ],
+      [
+        -88.39147691976746,
+        30.37373788439885
+      ],
+      [
+        -88.39144328643413,
+        30.373758267732192
+      ],
+      [
+        -88.39140901976744,
+        30.373776684398845
+      ],
+      [
+        -88.39137576976744,
+        30.373796084398833
+      ],
+      [
+        -88.39134301976743,
+        30.37381598439884
+      ],
+      [
+        -88.39131165310077,
+        30.373837867732185
+      ],
+      [
+        -88.39128053643407,
+        30.373860367732185
+      ],
+      [
+        -88.39124810310076,
+        30.373882317732196
+      ],
+      [
+        -88.39123033643412,
+        30.373891717732185
+      ],
+      [
+        -88.3912134031008,
+        30.373902634398846
+      ],
+      [
+        -88.3911946531008,
+        30.373911067732177
+      ],
+      [
+        -88.39117688643411,
+        30.37392083439885
+      ],
+      [
+        -88.39115806976744,
+        30.373929234398847
+      ],
+      [
+        -88.39113996976747,
+        30.373938234398857
+      ],
+      [
+        -88.39112171976745,
+        30.373947017732192
+      ],
+      [
+        -88.39108530310075,
+        30.37396455106552
+      ],
+      [
+        -88.39105013643407,
+        30.373982901065492
+      ],
+      [
+        -88.39101650310076,
+        30.37400261773218
+      ],
+      [
+        -88.39098286976744,
+        30.37402205106553
+      ],
+      [
+        -88.39095068643414,
+        30.37404281773218
+      ],
+      [
+        -88.39093411976741,
+        30.374053867732187
+      ],
+      [
+        -88.39090275310082,
+        30.3740751177322
+      ],
+      [
+        -88.39088483643413,
+        30.374084584398855
+      ],
+      [
+        -88.39086951976738,
+        30.374095551065526
+      ]
+    ]
+  },
+  "bbox": [
+    -88.39152655310079,
+    30.373706917732175,
+    -88.39086951976738,
+    30.374095551065526
+  ],
+  "properties": {
+    "sss:ping_start": 3278,
+    "sss:ping_end": 3567,
+    "sss:n_pings": 290,
+    "sss:length_m": 76.637,
+    "sss:source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "sss:ingestion_class": "standard",
+    "sss:run_id": "9b38e19bb53b0878",
+    "sss:global_id": "9b38e19bb53b0878/seg_000011",
+    "start_datetime": "2015-05-30T14:54:24.140000Z",
+    "end_datetime": "2015-05-30T14:55:02.960000Z",
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "derived_from",
+      "href": "../../pings.csv",
+      "type": "text/csv",
+      "title": "pings 3278-3567"
+    },
+    {
+      "rel": "root",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "preview": {
+      "href": "../../previews/seg_000011.png",
+      "type": "image/png",
+      "roles": [
+        "overview"
+      ]
+    },
+    "rms_flat": {
+      "href": "../../mosaics/rms_flat/seg_000011.png",
+      "type": "image/png",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "rms",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/rms_flat",
+      "roles": [
+        "visual"
+      ]
+    },
+    "rms_flat-grid": {
+      "href": "../../mosaics/rms_flat/seg_000011.npy",
+      "type": "application/octet-stream",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "rms",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/rms_flat",
+      "roles": [
+        "data"
+      ]
+    },
+    "mean_flat": {
+      "href": "../../mosaics/mean_flat/seg_000011.png",
+      "type": "image/png",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "mean",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/mean_flat",
+      "roles": [
+        "visual"
+      ]
+    },
+    "mean_flat-grid": {
+      "href": "../../mosaics/mean_flat/seg_000011.npy",
+      "type": "application/octet-stream",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "mean",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/mean_flat",
+      "roles": [
+        "data"
+      ]
+    },
+    "distance_flat": {
+      "href": "../../mosaics/distance_flat/seg_000011.png",
+      "type": "image/png",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "distance",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/distance_flat",
+      "roles": [
+        "visual"
+      ]
+    },
+    "distance_flat-grid": {
+      "href": "../../mosaics/distance_flat/seg_000011.npy",
+      "type": "application/octet-stream",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "distance",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/distance_flat",
+      "roles": [
+        "data"
+      ]
+    },
+    "max_flat": {
+      "href": "../../mosaics/max_flat/seg_000011.png",
+      "type": "image/png",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "max",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/max_flat",
+      "roles": [
+        "visual"
+      ]
+    },
+    "max_flat-grid": {
+      "href": "../../mosaics/max_flat/seg_000011.npy",
+      "type": "application/octet-stream",
+      "sss:slant_range_mode": "flat",
+      "sss:fusion": "max",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/max_flat",
+      "roles": [
+        "data"
+      ]
+    },
+    "rms_none": {
+      "href": "../../mosaics/rms_none/seg_000011.png",
+      "type": "image/png",
+      "sss:slant_range_mode": "none",
+      "sss:fusion": "rms",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/rms_none",
+      "roles": [
+        "visual"
+      ]
+    },
+    "rms_none-grid": {
+      "href": "../../mosaics/rms_none/seg_000011.npy",
+      "type": "application/octet-stream",
+      "sss:slant_range_mode": "none",
+      "sss:fusion": "rms",
+      "sss:pixel_m": 0.25,
+      "sss:range_m": 100.0,
+      "sss:global_id": "9b38e19bb53b0878/seg_000011/rms_none",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "USGS2015"
+}

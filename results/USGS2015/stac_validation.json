@@ -1,0 +1,19 @@
+{
+  "collection": "USGS2015",
+  "n_items": 46,
+  "core_valid": true,
+  "sss_valid": true,
+  "sss_valid_documents": [
+    47,
+    47
+  ],
+  "items": 46,
+  "validated_items": 46,
+  "collection_schemas": [
+    "https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://raw.githubusercontent.com/DAI-Research-LAB/sss_pipeline/v1.2.0/schema/sss-extension.json"
+  ],
+  "stac_version": "1.1.0",
+  "pystac": "1.15.2"
+}

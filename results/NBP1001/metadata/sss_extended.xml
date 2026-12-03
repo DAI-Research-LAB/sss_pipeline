@@ -84,7 +84,7 @@
         </sss:ChannelSummary>
       </sss:ChannelRadiometricSummaryList>
       <sss:ProcessingLineage>
-        <sss:pipelineVersion>1.1.0</sss:pipelineVersion>
+        <sss:pipelineVersion>1.2.0</sss:pipelineVersion>
         <sss:sourceFile>SS01 snip 2030 to 2045.XTF</sss:sourceFile>
         <sss:sourceSHA256>e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad</sss:sourceSHA256>
         <sss:ingestionClass>repaired</sss:ingestionClass>
@@ -92,6 +92,8 @@
         <sss:productChannelPair>{"port": 0, "stbd": 1, "freq_khz": [100.0, 100.0], "nadir_first": {"port": false, "stbd": true}}</sss:productChannelPair>
         <sss:flatBottomHeight>altitude above seabed, linearly interpolated where not recorded</sss:flatBottomHeight>
         <sss:segmentation>{"n_segments": 17, "parameters": {"target_length_m": 75.0, "time_gap_s": 10.0, "jump_m": 30.0, "stall_eps_m": 0.02, "stall_max_run": 400, "max_pings": 2000, "decimate_m": 2.0}}</sss:segmentation>
+        <sss:runId>099a77c7692df7cc</sss:runId>
+        <sss:configSHA256>12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999</sss:configSHA256>
       </sss:ProcessingLineage>
     </sss:SSS_ExtendedContent>
   </gmd:contentInfo>

@@ -1,0 +1,48 @@
+{
+  "product": {
+    "global_id": "0a68ef0f48c83ad9/seg_000014/rms_flat",
+    "file": "mosaics/rms_flat/seg_000014.png",
+    "sha256": "928f3904c08a1b5532058fb0e47efdecddcf4b8216a3a5102e95fe89ab7d1075",
+    "params": {
+      "slant_range_mode": "flat",
+      "fusion": "rms",
+      "pixel_m": 0.25,
+      "sample_stride": 2
+    }
+  },
+  "segment": {
+    "id": "seg_000014",
+    "global_id": "0a68ef0f48c83ad9/seg_000014",
+    "ping_start": 2954,
+    "ping_end": 3130,
+    "n_pings": 177,
+    "time_start": "2005-07-01 05:10:24",
+    "time_end": "2005-07-01 05:11:12.750000",
+    "segmentation": {
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "stall_eps_m": 0.02,
+      "stall_max_run": 400,
+      "max_pings": 2000,
+      "decimate_m": 2.0
+    }
+  },
+  "raw_arrays": {
+    "count": 177,
+    "first": "raw_arrays/ping_002954.npy",
+    "last": "raw_arrays/ping_003130.npy",
+    "all_exist": true
+  },
+  "source": {
+    "file": "NBP050501A.XTF",
+    "sha256": "eff306153151a11908a91fdd669b0c4f22133892833f0b6abcd9c319d6d77c7d",
+    "ingestion_class": "standard"
+  },
+  "run": {
+    "run_id": "0a68ef0f48c83ad9",
+    "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+    "pipeline_version": "1.2.0"
+  },
+  "stac_item": "stac/seg_000014/seg_000014.json"
+}

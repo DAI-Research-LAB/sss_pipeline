@@ -43,5 +43,22 @@
     ],
     "contact_name": "Nitthanet Natthakunlanan",
     "contact_email": "nitthanet.n68@rsu.ac.th"
+  },
+  "USGS2015": {
+    "title": "Subbottom and Sidescan Sonar Data Acquired in 2015 From Grand Bay, Mississippi and Alabama (U.S. Geological Survey Field Activity 2015-315-FA), line 15CCT03_SSS_150530144700",
+    "doi": "10.5066/P9374DKQ",
+    "cruise_id": "2015-315-FA",
+    "investigators": [],
+    "abstract": "Derived SSS products created with the sss_pipeline reference implementation from one Klein sidescan line of U.S. Geological Survey data release 10.5066/P9374DKQ (Grand Bay, Mississippi and Alabama, 2015). Source data: U.S. Geological Survey, public domain.",
+    "keywords": [
+      "sidescan sonar",
+      "Klein",
+      "XTF",
+      "2015-315-FA",
+      "Grand Bay",
+      "Gulf of Mexico"
+    ],
+    "contact_name": "Nitthanet Natthakunlanan",
+    "contact_email": "nitthanet.n68@rsu.ac.th"
   }
 }

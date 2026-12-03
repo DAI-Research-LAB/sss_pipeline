@@ -1,0 +1,48 @@
+{
+  "product": {
+    "global_id": "9b38e19bb53b0878/seg_000014/rms_flat",
+    "file": "mosaics/rms_flat/seg_000014.png",
+    "sha256": "dd0f398ff6991fd5e6029fe83a5900afdb9091cf73515d1ae41c5182bf5b2615",
+    "params": {
+      "slant_range_mode": "flat",
+      "fusion": "rms",
+      "pixel_m": 0.25,
+      "sample_stride": 2
+    }
+  },
+  "segment": {
+    "id": "seg_000014",
+    "global_id": "9b38e19bb53b0878/seg_000014",
+    "ping_start": 4156,
+    "ping_end": 4445,
+    "n_pings": 290,
+    "time_start": "2015-05-30 14:56:22.090000",
+    "time_end": "2015-05-30 14:57:00.910000",
+    "segmentation": {
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "stall_eps_m": 0.02,
+      "stall_max_run": 400,
+      "max_pings": 2000,
+      "decimate_m": 2.0
+    }
+  },
+  "raw_arrays": {
+    "count": 290,
+    "first": "raw_arrays/ping_004156.npy",
+    "last": "raw_arrays/ping_004445.npy",
+    "all_exist": true
+  },
+  "source": {
+    "file": "15CCT03_SSS_150530144700.xtf",
+    "sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "ingestion_class": "standard"
+  },
+  "run": {
+    "run_id": "9b38e19bb53b0878",
+    "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+    "pipeline_version": "1.2.0"
+  },
+  "stac_item": "stac/seg_000014/seg_000014.json"
+}

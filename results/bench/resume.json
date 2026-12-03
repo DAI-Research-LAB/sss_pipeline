@@ -1,0 +1,34 @@
+{
+  "max_pings": 4000,
+  "interrupted_after_segments": 10,
+  "status_after_kill": "running",
+  "markers_after_kill": 10,
+  "tmp_files_left": 0,
+  "partial_files_found": 0,
+  "segments_reused": 10,
+  "resumed_status": "complete",
+  "resumed_equal": true,
+  "progress_removed": true,
+  "rerun_already_complete": true,
+  "other_run_refused": true,
+  "quality_checks": [
+    {
+      "check": "preflight",
+      "result": "pass"
+    },
+    {
+      "check": "lineage",
+      "result": "pass"
+    },
+    {
+      "check": "viewer",
+      "result": "pass"
+    },
+    {
+      "check": "resume",
+      "result": "pass"
+    }
+  ],
+  "segments": 21,
+  "pass": true
+}

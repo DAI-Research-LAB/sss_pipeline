@@ -1,0 +1,73 @@
+{
+ "tool": "SidescanTools",
+ "version": "1.0.0",
+ "commit": "f4d43bf",
+ "input": "NBP050501A.XTF",
+ "exit_code": 1,
+ "elapsed_s": 631,
+ "failure": "IndexError: index 1024 is out of bounds for axis 1 with size 1024",
+ "config_changed": {
+  "output_resolution": 0.5,
+  "output_search_radius": 1.0,
+  "active_export_navigation": true
+ },
+ "outputs": [
+  {
+   "file": "NBP050501A_processed.png",
+   "bytes": 26432923,
+   "size": [
+    2048,
+    17104
+   ],
+   "text_chunks": {}
+  },
+  {
+   "file": "georef_out/NBP050501A_50mm_ch0_EPSG32618.tif",
+   "bytes": 9533000,
+   "crs": "EPSG:32618",
+   "tags": {
+    "actual_range": "[nan nan]",
+    "Conventions": "CF-1.7",
+    "history": "gmt nearneighbor georef_out\\outmedian_NBP050501A_ch0.xyz -G@GMTAPI@-S-O-G-G-G-Y-000000 -I0.5e -R-73.7401105004/-73.7267805319/-46.3740276505/-46.3424448845 -S1.0e -bi3d -ffg",
+    "long_name": "z",
+    "AREA_OR_POINT": "Area"
+   },
+   "band_tags": {},
+   "resolution_m": 0.5
+  },
+  {
+   "file": "georef_out/NBP050501A_50mm_ch1_EPSG32618.tif",
+   "bytes": 8731522,
+   "crs": "EPSG:32618",
+   "tags": {
+    "actual_range": "[nan nan]",
+    "Conventions": "CF-1.7",
+    "history": "gmt nearneighbor georef_out\\outmedian_NBP050501A_ch1.xyz -G@GMTAPI@-S-O-G-G-G-Y-000000 -I0.5e -R-73.7410523569/-73.7286174776/-46.3748876416/-46.342292203 -S1.0e -bi3d -ffg",
+    "long_name": "z",
+    "AREA_OR_POINT": "Area"
+   },
+   "band_tags": {},
+   "resolution_m": 0.5
+  },
+  {
+   "file": "georef_out/Navigation_NBP050501A_ch0.csv",
+   "bytes": 787714852,
+   "header": "# Nadir Longitude; Nadir Latitude; BS",
+   "rows": 17514496
+  },
+  {
+   "file": "georef_out/Navigation_NBP050501A_ch1.csv",
+   "bytes": 787509953,
+   "header": "# Nadir Longitude; Nadir Latitude; BS",
+   "rows": 17514496
+  }
+ ],
+ "recorded": {
+  "source_checksum": false,
+  "source_name": true,
+  "ping_range": false,
+  "software_version": false,
+  "processing_parameters": "gridding command only",
+  "png_metadata": false
+ }
+}

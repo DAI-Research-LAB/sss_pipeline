@@ -1,0 +1,48 @@
+{
+  "product": {
+    "global_id": "099a77c7692df7cc/seg_000014/rms_flat",
+    "file": "mosaics/rms_flat/seg_000014.png",
+    "sha256": "6c81fe6bce13789fe507a725cd2b533bc024e6239994b8212e2cdaade4921d95",
+    "params": {
+      "slant_range_mode": "flat",
+      "fusion": "rms",
+      "pixel_m": 0.25,
+      "sample_stride": 2
+    }
+  },
+  "segment": {
+    "id": "seg_000014",
+    "global_id": "099a77c7692df7cc/seg_000014",
+    "ping_start": 7880,
+    "ping_end": 8438,
+    "n_pings": 559,
+    "time_start": "2010-01-18 20:43:14.140000",
+    "time_end": "2010-01-18 20:44:09.820000",
+    "segmentation": {
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "stall_eps_m": 0.02,
+      "stall_max_run": 400,
+      "max_pings": 2000,
+      "decimate_m": 2.0
+    }
+  },
+  "raw_arrays": {
+    "count": 559,
+    "first": "raw_arrays/ping_007880.npy",
+    "last": "raw_arrays/ping_008438.npy",
+    "all_exist": true
+  },
+  "source": {
+    "file": "SS01 snip 2030 to 2045.XTF",
+    "sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "ingestion_class": "repaired"
+  },
+  "run": {
+    "run_id": "099a77c7692df7cc",
+    "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+    "pipeline_version": "1.2.0"
+  },
+  "stac_item": "stac/seg_000014/seg_000014.json"
+}

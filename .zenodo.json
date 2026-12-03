@@ -1,8 +1,8 @@
 {
   "title": "sss_pipeline: provenance-linked, segment-indexed side-scan sonar data model (reference implementation)",
   "upload_type": "software",
-  "version": "1.1.0",
-  "description": "Reference implementation of a provenance-linked, segment-level data model for side-scan sonar (XTF) data: compatibility-aware ingestion with recorded repair, ISO 19115/19139 and SSS companion metadata, acquisition-aware segment index (GeoJSON), preview strips, locally stitched product variants, descriptive metrics, and an interactive viewer. Includes run records and derived results for MGDS data sets NBP0505 (doi:10.1594/IEDA/306159) and NBP1001 (doi:10.1594/IEDA/316265). The Chonburi survey used in the paper is available from the corresponding author on request.",
+  "version": "1.2.0",
+  "description": "Reference implementation of a provenance-linked, segment-level data model for side-scan sonar (XTF) data: compatibility-aware ingestion with recorded repair, ISO 19115/19139 and SSS companion metadata, acquisition-aware segment index (GeoJSON), preview strips, locally stitched product variants, descriptive metrics, an interactive viewer, and a validated STAC 1.1.0 export with a JSON Schema for the sss: fields. Version 1.2.0 adds deterministic run and segment identity (run_id from source SHA-256, configuration and pipeline version), atomic writes with resumable and idempotent runs, recorded data-quality checks, and the scripts for the retrieval, scaling, storage and dataset-manifest measurements. Includes run records, derived results and STAC catalogs for MGDS data sets NBP0505 (doi:10.1594/IEDA/306159) and NBP1001 (doi:10.1594/IEDA/316265) and for one line of USGS data release 10.5066/P9374DKQ. The Chonburi survey used in the paper is available from the corresponding author on request.",
   "creators": [
     {
       "name": "Chaisiriprasert, Parkpoom",
@@ -24,7 +24,8 @@
     "data provenance",
     "GeoJSON",
     "FAIR data",
-    "metadata"
+    "metadata",
+    "SpatioTemporal Asset Catalog"
   ],
   "related_identifiers": [
     {
@@ -34,6 +35,11 @@
     },
     {
       "identifier": "10.1594/IEDA/316265",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5066/P9374DKQ",
       "relation": "isDerivedFrom",
       "scheme": "doi"
     }

@@ -1,0 +1,13 @@
+{
+  "source_file": "15CCT03_SSS_150530144700.xtf",
+  "source_bytes": 235876224,
+  "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+  "nav_units": 3,
+  "sonar_name": "Klein 3000",
+  "declared_sonar_channels": 2,
+  "exposed_sonar_info": 2,
+  "class": "standard",
+  "repair": null,
+  "source_modified": false,
+  "checked_utc": "2026-10-26T00:00:00+00:00"
+}

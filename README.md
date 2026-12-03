@@ -23,8 +23,12 @@ Every product is linked back to its segment, its pings, their raw arrays, and th
 |---|---|
 | `sss_pipeline.py` | The pipeline (8 stages: preflight, parse, metadata, segment, preview, stitch, metrics, viewer) |
 | `test_sss_pipeline.py` | Self-checks for segmentation (Algorithm 1), coordinates, ground range (Eq. 1), fusion rules, metrics (Eqs. 2–9), gap filling, nadir detection and header repair |
-| `datasets.json` | Dataset descriptions used for the metadata records (NBP0505, NBP1001) |
-| `run_all.sh` | Reproduces every public run twice (fixed `SOURCE_DATE_EPOCH`), exports and validates STAC, runs the damaged-file checks, and compares checksums |
+| `datasets.json` | Dataset descriptions used for the metadata records (NBP0505, NBP1001, USGS2015) |
+| `run_all.sh` | Reproduces every public run twice (fixed `SOURCE_DATE_EPOCH`), exports and validates STAC, runs the damaged-file, identity and resume checks and all measurements, and compares checksums |
+| `schema/sss-extension.json` | JSON Schema of the `sss:` STAC fields (stac-extensions template layout) |
+| `check_identity.py`, `check_resume.py` | Run-identity check, and interrupted-run/resume/rerun check (`bench/identity.json`, `bench/resume.json`) |
+| `profile_stages.py`, `bench_retrieval.py`, `storage_report.py` | Scaling with ping count, retrieval latency (GeoJSON vs SQLite R*Tree, 10³–10⁵ segments), storage overhead |
+| `build_dataset.py` | Reproducible training/test manifest with a per-segment split (`bench/ml_manifest.json`) |
 | `to_stac.py` | Exports a run as a STAC 1.1.0 Collection (one Item per segment) and validates it |
 | `check_unsupported.py` | Builds damaged copies of a valid XTF file and confirms the preflight check classifies them as *unsupported* |
 | `paper_numbers.py` | Collects the numbers reported in the paper from a finished run (`paper_numbers.json`) and builds the comparison figures |
@@ -55,8 +59,9 @@ pip install -r requirements.txt
    |---|---|---|
    | NBP0505 (primary) | 10.1594/IEDA/306159 | `NBP050501A.XTF` |
    | NBP1001 | 10.1594/IEDA/316265 | `SS01-snip-2030-to-2045.XTF` |
+   | USGS2015 | 10.5066/P9374DKQ | `15CCT03_SSS_150530144700.xtf` from `2015-315-FA_xtf.zip`, placed in `usgs_2015-315-FA/` |
 
-2. Run everything (self-checks, both data sets twice, STAC export and validation, damaged-file checks):
+2. Run everything (self-checks, every data set twice, STAC export and validation, damaged-file, identity and resume checks, measurements):
 
 ```bash
 bash run_all.sh python <folder with the XTF files> runs

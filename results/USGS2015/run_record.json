@@ -1,0 +1,198 @@
+{
+  "pipeline_version": "1.2.0",
+  "started_utc": "2026-10-26T00:00:00+00:00",
+  "config": {
+    "segment": {
+      "target_length_m": 75.0,
+      "time_gap_s": 10.0,
+      "jump_m": 30.0,
+      "stall_eps_m": 0.02,
+      "stall_max_run": 400,
+      "max_pings": 2000,
+      "decimate_m": 2.0
+    },
+    "preview": {
+      "width": 400,
+      "height": 600
+    },
+    "stitch": {
+      "pixel_m": 0.25,
+      "fallback_range_m": 75.0,
+      "sample_stride": 2,
+      "target_max_pings": 180,
+      "max_raster": 9000
+    },
+    "variants": [
+      [
+        "rms_flat",
+        "flat",
+        "rms"
+      ],
+      [
+        "rms_none",
+        "none",
+        "rms"
+      ],
+      [
+        "mean_flat",
+        "flat",
+        "mean"
+      ],
+      [
+        "distance_flat",
+        "flat",
+        "distance"
+      ],
+      [
+        "max_flat",
+        "flat",
+        "max"
+      ]
+    ]
+  },
+  "dataset": {
+    "title": "Subbottom and Sidescan Sonar Data Acquired in 2015 From Grand Bay, Mississippi and Alabama (U.S. Geological Survey Field Activity 2015-315-FA), line 15CCT03_SSS_150530144700",
+    "doi": "10.5066/P9374DKQ",
+    "cruise_id": "2015-315-FA",
+    "investigators": [],
+    "abstract": "Derived SSS products created with the sss_pipeline reference implementation from one Klein sidescan line of U.S. Geological Survey data release 10.5066/P9374DKQ (Grand Bay, Mississippi and Alabama, 2015). Source data: U.S. Geological Survey, public domain.",
+    "keywords": [
+      "sidescan sonar",
+      "Klein",
+      "XTF",
+      "2015-315-FA",
+      "Grand Bay",
+      "Gulf of Mexico"
+    ],
+    "contact_name": "Nitthanet Natthakunlanan",
+    "contact_email": "nitthanet.n68@rsu.ac.th"
+  },
+  "libraries": {
+    "pyxtf": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pyproj": "3.6.1",
+    "lxml": "6.0.2",
+    "pillow": "11.1.0",
+    "folium": "0.20.0"
+  },
+  "max_pings": null,
+  "ingestion": {
+    "source_file": "15CCT03_SSS_150530144700.xtf",
+    "source_bytes": 235876224,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "nav_units": 3,
+    "sonar_name": "Klein 3000",
+    "declared_sonar_channels": 2,
+    "exposed_sonar_info": 2,
+    "class": "standard",
+    "repair": null,
+    "source_modified": false,
+    "checked_utc": "2026-10-26T00:00:00+00:00"
+  },
+  "run_id": "9b38e19bb53b0878",
+  "config_sha256": "12ec5c033ee317539db98b9dc46f6be75169ca144cde32fcc5e7ee76c64da999",
+  "status": "complete",
+  "parse": {
+    "utm_epsg": 32616,
+    "channel_pair": {
+      "port": 0,
+      "stbd": 1,
+      "freq_khz": [
+        0.0,
+        0.0
+      ],
+      "nadir_first": {
+        "port": true,
+        "stbd": false
+      }
+    },
+    "nav_units": 3,
+    "flat_bottom_height": "altitude above seabed, linearly interpolated where not recorded",
+    "altitude_interpolated_pings": 0
+  },
+  "outputs_sha256": {
+    "pings.csv": "17bc46ed74da0ef25468807ec6793b9df36a8e754831de3cf1881d9ce5ffed0a",
+    "sss_index.geojson": "4f03b7038dff34bf3ca39c13ca950af8fdafa1a572331f72e51776b6bd259227",
+    "segment_preview_manifest.json": "4d6cd2a284a72c505b0ac1ec9845cb1e286109e786deec7e982165515b3cb035",
+    "segment_mosaic_manifest.json": "c38b8b43668ae8c04f59742b9a94161d2c764c4fd1c97ae6d6cbf8ba5d1d1b45",
+    "metadata/dataset_mgds.xml": "cf40a6d8a069016df9fcca099d2c6dce0c520bd04bd9af51d2434e22cf198fb5",
+    "metadata/sss_extended.xml": "9a15e96653f50490eb8f8d9a9a47165e45526baf51d947c401bfbb7a526d708d",
+    "metrics_summary.csv": "f05ca0826b2ccf0814c726d0844ea1c5b3d05c984a96c5facecf9cbcfb4376f5"
+  },
+  "products_tree_sha256": "280879802163566d0808534de43e862bb51475ad23e68623db1d0f18bfb5ce4b",
+  "timings_s": {
+    "1_preflight": 12.11,
+    "2_parse": 225.1,
+    "4_segment": 0.03,
+    "3_metadata": 0.01,
+    "5-7_products_metrics": 202.65,
+    "8_viewer": 8.04
+  },
+  "resources": {
+    "1_preflight": {
+      "time_s": 12.11,
+      "peak_working_set_mb": 98.4,
+      "read_mb": 225.1,
+      "written_mb": 0.0
+    },
+    "2_parse": {
+      "time_s": 225.1,
+      "peak_working_set_mb": 135.7,
+      "read_mb": 224.7,
+      "written_mb": 225.6
+    },
+    "4_segment": {
+      "time_s": 0.03,
+      "peak_working_set_mb": 135.7,
+      "read_mb": 0.0,
+      "written_mb": 0.0
+    },
+    "3_metadata": {
+      "time_s": 0.01,
+      "peak_working_set_mb": 135.7,
+      "read_mb": 0.0,
+      "written_mb": 0.0
+    },
+    "5-7_products_metrics": {
+      "time_s": 202.65,
+      "peak_working_set_mb": 230.3,
+      "read_mb": 1175.0,
+      "written_mb": 458.6
+    },
+    "8_viewer": {
+      "time_s": 8.04,
+      "peak_working_set_mb": 230.3,
+      "read_mb": 39.4,
+      "written_mb": 7.4
+    }
+  },
+  "quality_checks": [
+    {
+      "check": "preflight",
+      "result": "pass",
+      "detail": "standard"
+    },
+    {
+      "check": "lineage",
+      "result": "pass",
+      "detail": {
+        "I1_partition": true,
+        "I2_products_resolve": true,
+        "I3_raw_arrays_resolve": true,
+        "I4_source_recorded": true
+      }
+    },
+    {
+      "check": "viewer",
+      "result": "pass",
+      "detail": "every product file exists"
+    },
+    {
+      "check": "stac",
+      "result": "pass",
+      "detail": "46 of 46 Items and the Collection valid against STAC 1.1.0 core, file and sss schemas"
+    }
+  ],
+  "finished_utc": "2026-10-26T00:00:00+00:00"
+}

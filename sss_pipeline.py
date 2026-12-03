@@ -22,7 +22,10 @@ import hashlib
 import json
 import math
 import os
+import sys
+import shutil
 import time
+from contextlib import contextmanager
 from importlib.metadata import version
 
 import numpy as np
@@ -33,7 +36,7 @@ from pyproj import Transformer
 from pyxtf import XTFHeaderType
 from pyxtf.xtf_io import xtf_read_gen
 
-PIPELINE_VERSION = "1.1.0"
+PIPELINE_VERSION = "1.2.0"
 
 # Parameters reported in the paper (Sections IV-C, IV-D). Override with --config <json>.
 CONFIG = {
@@ -59,10 +62,104 @@ def sha256(path, chunk=1 << 20):
     return h.hexdigest()
 
 
+@contextmanager
+def atomic(path):
+    """Yield a temporary path next to `path`; rename it over `path` on success, remove it on failure.
+    A reader therefore sees either the previous file or the complete new one, never a partial file."""
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = f"{path}.tmp-{os.getpid()}"
+    try:
+        yield tmp
+        os.replace(tmp, path)
+    except BaseException:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        raise
+
+
 def write_json(path, obj):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
+    with atomic(path) as t, open(t, "w", encoding="utf-8") as f:
         json.dump(obj, f, indent=2, default=str)
+
+
+def save_npy(path, arr, **kw):
+    with atomic(path) as t, open(t, "wb") as f:          # a file handle: np.save would append .npy to a path
+        np.save(f, arr, **kw)
+
+
+def save_png(img, path):
+    with atomic(path) as t:
+        img.save(t, format="PNG")
+
+
+def save_csv(df, path, **kw):
+    with atomic(path) as t:
+        df.to_csv(t, **kw)
+
+
+def segment_done(out, sid, run_id):
+    """The completion marker of a segment, if it belongs to this run and every file it lists still has the
+    recorded SHA-256; otherwise None (the segment is regenerated)."""
+    p = os.path.join(out, "_progress", f"{sid}.json")
+    if not os.path.exists(p):
+        return None
+    with open(p, encoding="utf-8") as f:
+        mk = json.load(f)
+    if mk.get("run_id") != run_id:
+        return None
+    for rel, h in mk["files"].items():
+        q = os.path.join(out, rel)
+        if not os.path.exists(q) or sha256(q) != h:
+            return None
+    return mk
+
+
+def process_counters():
+    """Process peak/current memory (MB) and cumulative bytes read/written (MB), standard library only."""
+    if sys.platform == "win32":
+        import ctypes
+        from ctypes import wintypes
+
+        class PMC(ctypes.Structure):
+            _fields_ = [("cb", wintypes.DWORD), ("PageFaultCount", wintypes.DWORD)] + [
+                (n, ctypes.c_size_t) for n in ("PeakWorkingSetSize", "WorkingSetSize", "QuotaPeakPagedPoolUsage",
+                                               "QuotaPagedPoolUsage", "QuotaPeakNonPagedPoolUsage",
+                                               "QuotaNonPagedPoolUsage", "PagefileUsage", "PeakPagefileUsage")]
+
+        class IOC(ctypes.Structure):
+            _fields_ = [(n, ctypes.c_ulonglong) for n in ("ReadOperationCount", "WriteOperationCount",
+                                                          "OtherOperationCount", "ReadTransferCount",
+                                                          "WriteTransferCount", "OtherTransferCount")]
+        h = wintypes.HANDLE(-1)   # current-process pseudo-handle; a plain int is truncated on 64-bit
+        pmc, ioc = PMC(), IOC()
+        pmc.cb = ctypes.sizeof(PMC)
+        ctypes.windll.psapi.GetProcessMemoryInfo(h, ctypes.byref(pmc), pmc.cb)
+        ctypes.windll.kernel32.GetProcessIoCounters(h, ctypes.byref(ioc))
+        return {"peak_mb": pmc.PeakWorkingSetSize / 2**20, "current_mb": pmc.WorkingSetSize / 2**20,
+                "read_mb": ioc.ReadTransferCount / 2**20, "written_mb": ioc.WriteTransferCount / 2**20}
+    import resource
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (2**20 if sys.platform == "darwin" else 2**10)
+    io = {}
+    if os.path.exists("/proc/self/io"):
+        io = dict(line.split(": ") for line in open("/proc/self/io").read().splitlines() if line)
+    return {"peak_mb": peak, "current_mb": None, "read_mb": int(io.get("read_bytes", 0)) / 2**20,
+            "written_mb": int(io.get("write_bytes", 0)) / 2**20}
+
+
+def canonical_json(obj):
+    """Byte-stable JSON (sorted keys, no whitespace) used for identity hashing."""
+    return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+
+
+def run_identity(source_sha256, cfg, max_pings, version=None):
+    """run_id = first 16 hex of SHA-256(source SHA-256, canonical [config, max_pings], pipeline version).
+
+    Identical source, configuration and version give the same run_id; any change gives a new one.
+    Timestamps, output path and dataset title are deliberately excluded."""
+    version = version or PIPELINE_VERSION
+    conf = canonical_json([cfg, max_pings])
+    h = hashlib.sha256(source_sha256.encode() + b"\n" + conf + b"\n" + version.encode())
+    return {"run_id": h.hexdigest()[:16], "config_sha256": hashlib.sha256(conf).hexdigest()}
 
 
 def now_utc():
@@ -186,7 +283,7 @@ def parse(path, out, ingest, max_pings=None):
             tf, epsg = utm_transformer(lat, lon)
         ux, uy = tf.transform(lon, lat)
         raw_path = f"raw_arrays/ping_{i:06d}.npy"
-        np.save(os.path.join(out, raw_path), np.array(p.data, dtype=object), allow_pickle=True)
+        save_npy(os.path.join(out, raw_path), np.array(p.data, dtype=object), allow_pickle=True)
         row = {"ping_id": i,
                "timestamp": dt.datetime(p.Year, p.Month, p.Day, p.Hour, p.Minute, p.Second, p.HSeconds * 10000),
                "sensor_x": p.SensorXcoordinate, "sensor_y": p.SensorYcoordinate, "lat": lat, "lon": lon,
@@ -206,7 +303,7 @@ def parse(path, out, ingest, max_pings=None):
     df = pd.DataFrame(rows)
     alt = df.altitude.where(df.altitude > 0)
     df["height_used"] = alt.interpolate(limit_direction="both") if alt.notna().any() else df.depth
-    df.to_csv(os.path.join(out, "pings.csv"), index=False)
+    save_csv(df, os.path.join(out, "pings.csv"), index=False)
     nadir_first = {side: nadir_at_start(prof) for side, prof in profile.items()}
     return df, {"utm_epsg": epsg, "channel_pair": {**pair, "nadir_first": nadir_first}, "nav_units": int(fh.NavUnits),
                 "flat_bottom_height": "altitude above seabed, linearly interpolated where not recorded",
@@ -283,7 +380,7 @@ def build_dataset_xml(df, ds):
     return root, file_id
 
 
-def build_sss_xml(df, file_id, ds, ingest, parse_info, seg_summary):
+def build_sss_xml(df, file_id, ds, ingest, parse_info, seg_summary, ident=None):
     """SSS companion record (structure of code/6 (parse3)sss_extended_builder_upgrade.py) + lineage."""
     root = etree.Element(f"{{{NS['gmd']}}}MD_Metadata", nsmap={k: NS[k] for k in ("gmd", "gco", "sss")})
     cs(root, "gmd:fileIdentifier", file_id + "_SSS_EXT")
@@ -320,12 +417,15 @@ def build_sss_xml(df, file_id, ds, ingest, parse_info, seg_summary):
     S(lin, "sss:productChannelPair", json.dumps(parse_info["channel_pair"]))
     S(lin, "sss:flatBottomHeight", parse_info["flat_bottom_height"])
     S(lin, "sss:segmentation", json.dumps(seg_summary))
+    if ident:
+        S(lin, "sss:runId", ident["run_id"])
+        S(lin, "sss:configSHA256", ident["config_sha256"])
     return root
 
 
 def write_xml(root, path):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    etree.ElementTree(root).write(path, pretty_print=True, xml_declaration=True, encoding="UTF-8")
+    with atomic(path) as t:
+        etree.ElementTree(root).write(t, pretty_print=True, xml_declaration=True, encoding="UTF-8")
 
 
 # ----------------------------------------------------------------------------- 4 segment (Algorithm 1)
@@ -361,7 +461,7 @@ def decimate(lon, lat, x, y, step_m):
     return [[float(lon[i]), float(lat[i])] for i in keep]
 
 
-def build_index(df, ingest, p):
+def build_index(df, ingest, p, run_id=None):
     t = (df.timestamp - df.timestamp.iloc[0]).dt.total_seconds().to_numpy()
     x, y, lon, lat = (df[c].to_numpy() for c in ("utm_x", "utm_y", "lon", "lat"))
     feats = [{"type": "Feature", "id": "trackline",
@@ -374,16 +474,56 @@ def build_index(df, ingest, p):
         if len(coords) < 2:
             coords = coords * 2
         feats.append({"type": "Feature", "id": sid, "geometry": {"type": "LineString", "coordinates": coords},
-                      "properties": {"kind": "segment", "segment_id": sid, "ping_start": int(a), "ping_end": int(b),
+                      "properties": {"kind": "segment", "segment_id": sid, "run_id": run_id,
+                                     "global_id": f"{run_id}/{sid}", "ping_start": int(a), "ping_end": int(b),
                                      "n_pings": int(b - a + 1), "time_start": str(df.timestamp.iloc[a]),
                                      "time_end": str(df.timestamp.iloc[b]), "length_m": round(length, 3),
                                      "source_file": ingest["source_file"], "source_sha256": ingest["source_sha256"],
                                      "ingestion_class": ingest["class"], "segmentation": p, "products": {}}})
-    return {"type": "FeatureCollection", "pipeline_version": PIPELINE_VERSION, "features": feats}
+    return {"type": "FeatureCollection", "pipeline_version": PIPELINE_VERSION, "run_id": run_id, "features": feats}
 
 
 def segments_of(index):
     return [f for f in index["features"] if f["properties"]["kind"] == "segment"]
+
+
+def check_lineage(out, df, index, prev_man, mos_man, source_sha256, run_id=None, hashes=True):
+    """Check invariants I1-I4 of the paper (Section III-C) on every link, no sampling.
+
+    I1 segments partition the ping table into consecutive runs; I2 every product resolves to an existing segment
+    and its files exist (and match their recorded SHA-256); I3 every raw-array reference resolves; I4 every segment
+    records the source checksum (and the run id)."""
+    segs = sorted(segments_of(index), key=lambda f: f["properties"]["ping_start"])
+    ids = {f["id"] for f in segs}
+    spans = [(f["properties"]["ping_start"], f["properties"]["ping_end"]) for f in segs]
+    i1 = bool(spans) and spans[0][0] == 0 and spans[-1][1] == len(df) - 1 and \
+        all(b[0] == a[1] + 1 for a, b in zip(spans, spans[1:]))
+
+    def product_ok(m, files):
+        if m["segment_id"] not in ids or not all(os.path.exists(os.path.join(out, m[k])) for k in files):
+            return False
+        if hashes:
+            for k, hk in (("file", "sha256"), ("grid", "grid_sha256")):
+                if hk in m and sha256(os.path.join(out, m[k])) != m[hk]:
+                    return False
+        return True
+
+    by_variant = {}
+    for m in mos_man:
+        by_variant.setdefault(m["product"], []).append(m)
+    variants = {k: [len(v), sum(product_ok(m, ("file", "grid")) for m in v)] for k, v in by_variant.items()}
+    prev_ok = sum(product_ok(m, ("file",)) for m in prev_man)
+    raw_ok = int(sum(os.path.exists(os.path.join(out, r)) for r in df.raw_array_path))
+    i4 = all(f["properties"]["source_sha256"] == source_sha256 and
+             (run_id is None or f["properties"].get("run_id") == run_id) for f in segs)
+    res = {"features": len(index["features"]), "segments": len(segs), "preview_entries": len(prev_man),
+           "preview_match": prev_ok, "variants": variants, "raw_links": [len(df), raw_ok],
+           "segment_ping_coverage": int(sum(f["properties"]["n_pings"] for f in segs))}
+    res["invariants"] = {"I1_partition": i1,
+                         "I2_products_resolve": prev_ok == len(prev_man) and all(a == b for a, b in variants.values()),
+                         "I3_raw_arrays_resolve": raw_ok == len(df),
+                         "I4_source_recorded": i4}
+    return res
 
 
 # ----------------------------------------------------------------------------- 5 preview
@@ -404,8 +544,7 @@ def make_preview(out, df, seg, pair, p):
     img = np.hstack([P, St])
     u8 = normalize_u8(img)
     rel = f"previews/{seg['id']}.png"
-    os.makedirs(os.path.join(out, "previews"), exist_ok=True)
-    Image.fromarray(u8).resize((p["width"], p["height"]), Image.BILINEAR).save(os.path.join(out, rel))
+    save_png(Image.fromarray(u8).resize((p["width"], p["height"]), Image.BILINEAR), os.path.join(out, rel))
     return rel
 
 
@@ -576,8 +715,7 @@ def build_viewer(out, index, variants, df, epsg):
                 img = img.transpose(Image.TRANSPOSE)    # stored along-track horizontal; make across-track horizontal
             im, ex, ny = overlay_image(img, heading, g["raster"][0] * g["pixel_m"], g["raster"][1] * g["pixel_m"])
             rel = f"viewer/{k}/{sid}.png"
-            os.makedirs(os.path.join(out, "viewer", k), exist_ok=True)
-            im.save(os.path.join(out, rel))
+            save_png(im, os.path.join(out, rel))
             (w_, s_), (e_, n_) = to_ll.transform(cx - ex / 2, cy - ny / 2), to_ll.transform(cx + ex / 2, cy + ny / 2)
             ov = folium.raster_layers.ImageOverlay("https://x", bounds=[[s_, w_], [n_, e_]])
             ov.url = rel                                # link the file; folium would embed a local path as base64
@@ -634,7 +772,8 @@ sssSetMode();
     m.get_root().header.add_child(folium.Element(VIEWER_CSS))
     m.get_root().html.add_child(folium.Element(panel))
     m.get_root().script.add_child(folium.Element(js))
-    m.save(os.path.join(out, "sss_index_viewer.html"))
+    with atomic(os.path.join(out, "sss_index_viewer.html")) as t:
+        m.save(t)
 
 
 # ----------------------------------------------------------------------------- run
@@ -649,46 +788,102 @@ def tree_sha256(out, dirs):
     return h.hexdigest()
 
 
-def run(xtf, out, ds, cfg=CONFIG, max_pings=None):
-    os.makedirs(out, exist_ok=True)
-    t_mark, timings = [time.perf_counter()], {}
+def start_state(out, run_id, force):
+    """Decide what to do with the output folder: 'fresh', 'resume', or 'complete' (nothing to do).
+    A folder holding another run (or unknown files) is refused unless --force, which clears only folders that
+    hold a pipeline run record."""
+    rp = os.path.join(out, "run_record.json")
+    prev = None
+    if os.path.exists(rp):
+        with open(rp, encoding="utf-8") as f:
+            prev = json.load(f)
+    if not os.path.isdir(out) or not os.listdir(out):
+        return "fresh"
+    if force:
+        if prev is None:
+            raise SystemExit(f"--force refused: {out} has no run_record.json; use an empty or pipeline output folder")
+        shutil.rmtree(out)
+        return "fresh"
+    if prev and prev.get("run_id") == run_id:
+        return "complete" if prev.get("status") == "complete" else "resume"
+    print(f"{out} holds a different run ({(prev or {}).get('run_id', 'unknown')}, this run is {run_id}); "
+          "use another folder or --force", file=sys.stderr)
+    raise SystemExit(2)
+
+
+def run(xtf, out, ds, cfg=CONFIG, max_pings=None, force=False):
+    t_mark, timings, resources = [time.perf_counter()], {}, {}
+    # ponytail: OS-level peak working set only; tracemalloc slowed the run 3-4x and distorted the timings
+    io_mark = [process_counters()]
 
     def lap(name):
         now = time.perf_counter(); timings[name] = round(now - t_mark[0], 2); t_mark[0] = now
+        c = process_counters()
+        resources[name] = {"time_s": timings[name], "peak_working_set_mb": round(c["peak_mb"], 1),
+                           "read_mb": round(c["read_mb"] - io_mark[0]["read_mb"], 1),
+                           "written_mb": round(c["written_mb"] - io_mark[0]["written_mb"], 1)}
+        io_mark[0] = c
     rec = {"pipeline_version": PIPELINE_VERSION, "started_utc": now_utc(), "config": cfg, "dataset": ds,
            "libraries": {k: version(k) for k in ("pyxtf", "numpy", "pandas", "pyproj", "lxml", "pillow", "folium")},
            "max_pings": max_pings}
     ingest = preflight(xtf)
+    ident = run_identity(ingest["source_sha256"], cfg, max_pings)
+    run_id = ident["run_id"]
+    state = start_state(out, run_id, force)
+    if state == "complete":
+        print(f"already complete {run_id}")
+        return
+    if state == "resume":                                   # leftovers of writes cut off by the interruption
+        for root, _, files in os.walk(out):
+            for fn in files:
+                if ".tmp-" in fn:
+                    os.remove(os.path.join(root, fn))
     write_json(os.path.join(out, "ingestion_record.json"), ingest)
     rec["ingestion"] = ingest
-    lap("1_preflight"); print(f"[1] preflight: {ingest['class']}")
+    rec.update(ident)
+    rec["status"] = "running"
+    checks = [{"check": "preflight", "result": "fail" if ingest["class"] == "unsupported" else "pass",
+               "detail": ingest["class"] + (f": {ingest['reason']}" if ingest.get("reason") else "")}]
+    lap("1_preflight"); print(f"[1] preflight: {ingest['class']} ({state}, run {run_id})")
     if ingest["class"] == "unsupported":
+        rec.update(status="unsupported", quality_checks=checks)
         write_json(os.path.join(out, "run_record.json"), rec)
         raise SystemExit(f"unsupported input: {ingest.get('reason')}")
+    write_json(os.path.join(out, "run_record.json"), rec)
+
+    # ponytail: only the product stage resumes per segment; parsing (deterministic, ~1/4 of the time) is redone
 
     df, info = parse(xtf, out, ingest, max_pings)
     rec["parse"] = info
     lap("2_parse"); print(f"[2] parse: {len(df)} pings, EPSG:{info['utm_epsg']}, pair {info['channel_pair']}")
 
-    index = build_index(df, ingest, cfg["segment"])
+    index = build_index(df, ingest, cfg["segment"], run_id)
     segs = segments_of(index)
     seg_summary = {"n_segments": len(segs), "parameters": cfg["segment"]}
     lap("4_segment"); print(f"[4] segment: {len(segs)} segments")
 
     root, file_id = build_dataset_xml(df, ds)
     write_xml(root, os.path.join(out, "metadata", "dataset_mgds.xml"))
-    write_xml(build_sss_xml(df, file_id, ds, ingest, info, seg_summary),
+    write_xml(build_sss_xml(df, file_id, ds, ingest, info, seg_summary, ident),
               os.path.join(out, "metadata", "sss_extended.xml"))
     lap("3_metadata"); print("[3] metadata written")
 
-    pair, prev_man, mos_man, rows = info["channel_pair"], [], [], []
+    pair, prev_man, mos_man, rows, reused = info["channel_pair"], [], [], [], 0
     for f in segs:
         sid, pr = f["id"], f["properties"]
-        lineage = {"segment_id": sid, "ping_start": pr["ping_start"], "ping_end": pr["ping_end"],
+        mk = segment_done(out, sid, run_id) if state == "resume" else None
+        if mk:                                               # verified earlier work: reuse its records unchanged
+            pr["products"].update(mk["products"])
+            prev_man.append(mk["preview"]); mos_man += mk["mosaics"]; rows += mk["rows"]; reused += 1
+            print(f"    {sid}: reused (marker verified)")
+            continue
+        n_mos, n_rows = len(mos_man), len(rows)
+        lineage = {"segment_id": sid, "run_id": run_id, "ping_start": pr["ping_start"], "ping_end": pr["ping_end"],
                    "source_sha256": ingest["source_sha256"]}
         rel = make_preview(out, df, f, pair, cfg["preview"])
         pr["products"]["preview"] = rel
-        prev_man.append({**lineage, "product": "preview", "file": rel, "params": cfg["preview"]})
+        prev_man.append({**lineage, "global_id": f"{run_id}/{sid}/preview", "product": "preview", "file": rel,
+                         "sha256": sha256(os.path.join(out, rel)), "params": cfg["preview"]})
         prev_img = np.asarray(Image.open(os.path.join(out, rel)), float)
         rows.append({"segment_id": sid, "variant": "preview", **metrics(prev_img)})
         for mode in sorted({v[1] for v in cfg["variants"]}):
@@ -698,34 +893,55 @@ def run(xtf, out, ds, cfg=CONFIG, max_pings=None):
                     continue
                 grid = fuse(acc, rule)
                 base = f"mosaics/{name}/{sid}"
-                os.makedirs(os.path.join(out, "mosaics", name), exist_ok=True)
-                np.save(os.path.join(out, base + ".npy"), grid)
+                save_npy(os.path.join(out, base + ".npy"), grid)
                 u8 = normalize_u8(np.nan_to_num(grid), acc["n"] > 0)
-                Image.fromarray(np.dstack([u8, u8, u8, np.where(acc["n"] > 0, 255, 0).astype(np.uint8)])) \
-                     .save(os.path.join(out, base + ".png"))
+                save_png(Image.fromarray(np.dstack([u8, u8, u8, np.where(acc["n"] > 0, 255, 0).astype(np.uint8)])),
+                         os.path.join(out, base + ".png"))
                 pr["products"][name] = base + ".png"
-                mos_man.append({**lineage, "product": name, "file": base + ".png", "grid": base + ".npy",
+                mos_man.append({**lineage, "global_id": f"{run_id}/{sid}/{name}", "product": name,
+                                "file": base + ".png", "sha256": sha256(os.path.join(out, base + ".png")),
+                                "grid": base + ".npy", "grid_sha256": sha256(os.path.join(out, base + ".npy")),
                                 "params": {**cfg["stitch"], "slant_range_mode": mode, "fusion": rule, **geo}})
                 rows.append({"segment_id": sid, "variant": name, **metrics(grid, acc["n"])})
+        seg_mos = mos_man[n_mos:]
+        files = {prev_man[-1]["file"]: prev_man[-1]["sha256"]}
+        for e in seg_mos:
+            files.update({e["file"]: e["sha256"], e["grid"]: e["grid_sha256"]})
+        write_json(os.path.join(out, "_progress", f"{sid}.json"),
+                   {"run_id": run_id, "files": files, "products": pr["products"], "preview": prev_man[-1],
+                    "mosaics": seg_mos, "rows": rows[n_rows:]})
         print(f"    {sid}: preview + {len(cfg['variants'])} variants")
     write_json(os.path.join(out, "segment_preview_manifest.json"), prev_man)
     write_json(os.path.join(out, "segment_mosaic_manifest.json"), mos_man)
     write_json(os.path.join(out, "sss_index.geojson"), index)
     per = pd.DataFrame(rows)
-    per.to_csv(os.path.join(out, "metrics_per_segment.csv"), index=False)
-    per.drop(columns="segment_id").groupby("variant", sort=False).mean().to_csv(os.path.join(out, "metrics_summary.csv"))
+    save_csv(per, os.path.join(out, "metrics_per_segment.csv"), index=False)
+    save_csv(per.drop(columns="segment_id").groupby("variant", sort=False).mean(),
+             os.path.join(out, "metrics_summary.csv"))
     lap("5-7_products_metrics"); print("[5-7] products, manifests and metrics written")
 
-    build_viewer(out, index, cfg["variants"], df, info["utm_epsg"])
+    build_viewer(out, index, cfg["variants"], df, info["utm_epsg"])   # raises if any product file is missing
     lap("8_viewer"); print("[8] viewer written")
+
+    lin = check_lineage(out, df, index, prev_man, mos_man, ingest["source_sha256"], run_id, hashes=True)
+    checks.append({"check": "lineage", "result": "pass" if all(lin["invariants"].values()) else "fail",
+                   "detail": lin["invariants"]})
+    checks.append({"check": "viewer", "result": "pass", "detail": "every product file exists"})
+    if reused:
+        checks.append({"check": "resume", "result": "pass",
+                       "detail": f"{reused} of {len(segs)} segments reused after their file hashes were verified"})
 
     outputs = ["pings.csv", "sss_index.geojson", "segment_preview_manifest.json", "segment_mosaic_manifest.json",
                "metadata/dataset_mgds.xml", "metadata/sss_extended.xml", "metrics_summary.csv"]
     rec["outputs_sha256"] = {o: sha256(os.path.join(out, o)) for o in outputs}
     rec["products_tree_sha256"] = tree_sha256(out, ["raw_arrays", "previews", "mosaics"])
     rec["timings_s"] = timings
+    rec["resources"] = resources
+    rec["quality_checks"] = checks
     rec["finished_utc"] = now_utc()
-    write_json(os.path.join(out, "run_record.json"), rec)
+    rec["status"] = "complete"
+    write_json(os.path.join(out, "run_record.json"), rec)        # the completion state is written last
+    shutil.rmtree(os.path.join(out, "_progress"), ignore_errors=True)
     print("[done] run_record.json")
 
 
@@ -737,6 +953,7 @@ if __name__ == "__main__":
     ap.add_argument("--datasets", default=os.path.join(os.path.dirname(__file__), "datasets.json"))
     ap.add_argument("--config", help="JSON file overriding CONFIG")
     ap.add_argument("--max-pings", type=int, help="limit pings (smoke test)")
+    ap.add_argument("--force", action="store_true", help="clear an output folder that holds another run")
     a = ap.parse_args()
     cfg = CONFIG
     if a.config:
@@ -744,4 +961,4 @@ if __name__ == "__main__":
             cfg = {**CONFIG, **json.load(f)}
     with open(a.datasets, encoding="utf-8") as f:
         ds = json.load(f)[a.dataset]
-    run(a.xtf, a.out, ds, cfg, a.max_pings)
+    run(a.xtf, a.out, ds, cfg, a.max_pings, a.force)

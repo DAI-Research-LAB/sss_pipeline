@@ -1,0 +1,692 @@
+[
+  {
+    "segment_id": "seg_000000",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 0,
+    "ping_end": 299,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000000/preview",
+    "product": "preview",
+    "file": "previews/seg_000000.png",
+    "sha256": "cdb31690b0ba5a1fe447725ad440a22c36c02109e8f6c1d8ae55a99d17fe02ec",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000001",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 300,
+    "ping_end": 619,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000001/preview",
+    "product": "preview",
+    "file": "previews/seg_000001.png",
+    "sha256": "dff2c5f62d74e1093d8e18945de42ae1751501b8d31e4db23130d929aba5ea48",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000002",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 620,
+    "ping_end": 939,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000002/preview",
+    "product": "preview",
+    "file": "previews/seg_000002.png",
+    "sha256": "225a8acdffea028b58f462b07d1dfdb5e8ebde837f2bed3fcc5a1dd97d0a3d44",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000003",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 940,
+    "ping_end": 1237,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000003/preview",
+    "product": "preview",
+    "file": "previews/seg_000003.png",
+    "sha256": "bfd26fc61c86152a8a284d3db39f8997c4ad196aee0662372df57482bdce0a79",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000004",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 1238,
+    "ping_end": 1527,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000004/preview",
+    "product": "preview",
+    "file": "previews/seg_000004.png",
+    "sha256": "28616fcc390a81552689add80eda07c29b2222692ec44df749eb006906651219",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000005",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 1528,
+    "ping_end": 1825,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000005/preview",
+    "product": "preview",
+    "file": "previews/seg_000005.png",
+    "sha256": "9b53d3bad01a379db3dd08ea22218fc9fec1300ce7ea054aed9837ff9d3dbd99",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000006",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 1826,
+    "ping_end": 2115,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000006/preview",
+    "product": "preview",
+    "file": "previews/seg_000006.png",
+    "sha256": "cf20df84f16d0ab92aa03639a67671ea6600e9bc43ef660b5bc3ca64aa16a48c",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000007",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 2116,
+    "ping_end": 2406,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000007/preview",
+    "product": "preview",
+    "file": "previews/seg_000007.png",
+    "sha256": "f1650de494baa474fbd409e6becead0ff6a8989ed9d864ba000159081d4dcde8",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000008",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 2407,
+    "ping_end": 2696,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000008/preview",
+    "product": "preview",
+    "file": "previews/seg_000008.png",
+    "sha256": "126db1c656f2f58ff3b60e349f77b84c440582f6adf7f15f20469caa7b338c61",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000009",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 2697,
+    "ping_end": 2986,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000009/preview",
+    "product": "preview",
+    "file": "previews/seg_000009.png",
+    "sha256": "60297d1eae79f703c7938162c211680d2348d119862d6945d8813718c81b84ec",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000010",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 2987,
+    "ping_end": 3277,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000010/preview",
+    "product": "preview",
+    "file": "previews/seg_000010.png",
+    "sha256": "b7ef48b6f78a75951470db4d8e02166d7cfb77f974da211f494a0c5019fb6af8",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000011",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 3278,
+    "ping_end": 3567,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000011/preview",
+    "product": "preview",
+    "file": "previews/seg_000011.png",
+    "sha256": "9abba10006c063de6d1698818526b335539cff5ef03541ea15c6e7b8d7681224",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000012",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 3568,
+    "ping_end": 3857,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000012/preview",
+    "product": "preview",
+    "file": "previews/seg_000012.png",
+    "sha256": "b4f6a928690dff1a4a34c33ee2f8b23a3bed7c06af649a23a89a277cfd40b4f3",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000013",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 3858,
+    "ping_end": 4155,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000013/preview",
+    "product": "preview",
+    "file": "previews/seg_000013.png",
+    "sha256": "51f61958cb5cfdf47bff4850dfafcc0cada283365a3c2f07738eb832d8164f28",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000014",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 4156,
+    "ping_end": 4445,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000014/preview",
+    "product": "preview",
+    "file": "previews/seg_000014.png",
+    "sha256": "9e21169114ba634063e7d9d6a00bda0893b2a689c581a8ba237d363fce411363",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000015",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 4446,
+    "ping_end": 4736,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000015/preview",
+    "product": "preview",
+    "file": "previews/seg_000015.png",
+    "sha256": "ef16fe0c7e00d5f593d1f5efd400782c20e63bb785f64754726e421c6777ed47",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000016",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 4737,
+    "ping_end": 5026,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000016/preview",
+    "product": "preview",
+    "file": "previews/seg_000016.png",
+    "sha256": "94a78cd770b8cae915b6f041fea43b67ffe81d150a4099ae288a5a25b14d0afa",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000017",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 5027,
+    "ping_end": 5324,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000017/preview",
+    "product": "preview",
+    "file": "previews/seg_000017.png",
+    "sha256": "cb91087990790163e98805ad16cee9e8886dc2dbed3b0442f6ae10e21fd036ba",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000018",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 5325,
+    "ping_end": 5622,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000018/preview",
+    "product": "preview",
+    "file": "previews/seg_000018.png",
+    "sha256": "34165966594abe9a3bdfb7e338f570cf644bb32b508a0216abf9d4bdb805e7da",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000019",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 5623,
+    "ping_end": 5919,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000019/preview",
+    "product": "preview",
+    "file": "previews/seg_000019.png",
+    "sha256": "609b627b077d04d9fc3533dd3637a686aa1be48dda96d8e94af42153cd85af7e",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000020",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 5920,
+    "ping_end": 6225,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000020/preview",
+    "product": "preview",
+    "file": "previews/seg_000020.png",
+    "sha256": "20f3e4a59248334929f2e1815ec6ce4320a155942bf07251485644c1b20e1831",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000021",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 6226,
+    "ping_end": 6522,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000021/preview",
+    "product": "preview",
+    "file": "previews/seg_000021.png",
+    "sha256": "0f1f5158fd26777b99ffa406d26849220b0e3f35e2b94ef3cbd2593c921a7a7a",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000022",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 6523,
+    "ping_end": 6820,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000022/preview",
+    "product": "preview",
+    "file": "previews/seg_000022.png",
+    "sha256": "6bd082fd99d60f95516a829bae616839375075373676198594746942f492e1f1",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000023",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 6821,
+    "ping_end": 7118,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000023/preview",
+    "product": "preview",
+    "file": "previews/seg_000023.png",
+    "sha256": "f622578dacc1e0620c9299dec42f8547a9811a9a70678fded2ed8afd08eaad09",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000024",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 7119,
+    "ping_end": 7416,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000024/preview",
+    "product": "preview",
+    "file": "previews/seg_000024.png",
+    "sha256": "69644df840d0aaf8c2dbbcd7f9a66ed84b321b13a5acf858e158deeb5f6fb175",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000025",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 7417,
+    "ping_end": 7713,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000025/preview",
+    "product": "preview",
+    "file": "previews/seg_000025.png",
+    "sha256": "733551a8996313d5fea9c19fa167395abd05fd9a2f414f876e39648d19b31a36",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000026",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 7714,
+    "ping_end": 8011,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000026/preview",
+    "product": "preview",
+    "file": "previews/seg_000026.png",
+    "sha256": "6cf1e5d7c811bb6eaa83967256c19731fa70b7fb89d9c36d0f0125c420fb960e",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000027",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 8012,
+    "ping_end": 8309,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000027/preview",
+    "product": "preview",
+    "file": "previews/seg_000027.png",
+    "sha256": "987e82437dc09d4e8810aee9a1d92c8d2a4dc56aa8b819bf1e230b3e6f46502a",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000028",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 8310,
+    "ping_end": 8607,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000028/preview",
+    "product": "preview",
+    "file": "previews/seg_000028.png",
+    "sha256": "61b851b09c571599f64cc62cab7b31e082c722bd05e2f7217b8cf875904d6e04",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000029",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 8608,
+    "ping_end": 8904,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000029/preview",
+    "product": "preview",
+    "file": "previews/seg_000029.png",
+    "sha256": "ba85966bfc892aa30677ba364767acdcae5c318b1efdf54008ff51ca97104242",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000030",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 8905,
+    "ping_end": 9210,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000030/preview",
+    "product": "preview",
+    "file": "previews/seg_000030.png",
+    "sha256": "b8407762f31a54a3c571d68f4a0205a87932831baf7c5a79a49c628f519e847d",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000031",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 9211,
+    "ping_end": 9507,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000031/preview",
+    "product": "preview",
+    "file": "previews/seg_000031.png",
+    "sha256": "edb490f7fbc7f2fb29ef8f8de784aaf31396987eb9c5cbd8dab0d963e60f1371",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000032",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 9508,
+    "ping_end": 9805,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000032/preview",
+    "product": "preview",
+    "file": "previews/seg_000032.png",
+    "sha256": "b3cb7376cf6bf9a34dc99dabbd3a62dea5b819c38db06f6b45965fe2cd2c6171",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000033",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 9806,
+    "ping_end": 10103,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000033/preview",
+    "product": "preview",
+    "file": "previews/seg_000033.png",
+    "sha256": "cd9f67140c7a0fdbab02b3b40f8d8540066a1525057e67e45d3ba17dae0a48dc",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000034",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 10104,
+    "ping_end": 10401,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000034/preview",
+    "product": "preview",
+    "file": "previews/seg_000034.png",
+    "sha256": "7aa172cecbac5ef9d5d5a5290ef945ce64b2538faf9211b11e45c66671aec4aa",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000035",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 10402,
+    "ping_end": 10698,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000035/preview",
+    "product": "preview",
+    "file": "previews/seg_000035.png",
+    "sha256": "3d4dcb720b6db1891eda27a2e7c2a312c17c846c4bab2cee8a8670575b08ca57",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000036",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 10699,
+    "ping_end": 10996,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000036/preview",
+    "product": "preview",
+    "file": "previews/seg_000036.png",
+    "sha256": "98814de5fa08de94e2cce0880f08b0f0a5fea4335f142d0bbfeefe6356a9fec0",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000037",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 10997,
+    "ping_end": 11294,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000037/preview",
+    "product": "preview",
+    "file": "previews/seg_000037.png",
+    "sha256": "60b971a3da0ca41cf68196041e96c352065c9af5839ace15095c9906b62da9ef",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000038",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 11295,
+    "ping_end": 11592,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000038/preview",
+    "product": "preview",
+    "file": "previews/seg_000038.png",
+    "sha256": "dcc63dceb3ea4e89cdd159df1dd20b523d833a57048d7f7f0c31515a0d80f8a8",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000039",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 11593,
+    "ping_end": 11890,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000039/preview",
+    "product": "preview",
+    "file": "previews/seg_000039.png",
+    "sha256": "c8751941e84b1cb9896298678d3d580992d97dad2e16fb70f2ac9cf426f4a5fb",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000040",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 11891,
+    "ping_end": 12195,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000040/preview",
+    "product": "preview",
+    "file": "previews/seg_000040.png",
+    "sha256": "ff55550c65fdbfa95ceba2f2a684da072be82f44a64b02781e85493703794682",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000041",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 12196,
+    "ping_end": 12500,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000041/preview",
+    "product": "preview",
+    "file": "previews/seg_000041.png",
+    "sha256": "73f8b48cf5233d9dbe5a18519cb7a9e756ba93c4e08fd3c3babcf3ee7561e224",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000042",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 12501,
+    "ping_end": 12760,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000042/preview",
+    "product": "preview",
+    "file": "previews/seg_000042.png",
+    "sha256": "38df35ed4a4a10e9fd59f9022172b00418362a2125eef4a74b201007e79f6cdf",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000043",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 12761,
+    "ping_end": 13043,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000043/preview",
+    "product": "preview",
+    "file": "previews/seg_000043.png",
+    "sha256": "04f5b8ad5203a01871e008d5df14ed93821e535b2311c1e94172f124ccb9c3c4",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000044",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 13044,
+    "ping_end": 13319,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000044/preview",
+    "product": "preview",
+    "file": "previews/seg_000044.png",
+    "sha256": "c8b76cf1c061fe1badee1b4c267e3e0c1d48decc33ba0c0e85788d4a91dd875e",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  },
+  {
+    "segment_id": "seg_000045",
+    "run_id": "9b38e19bb53b0878",
+    "ping_start": 13320,
+    "ping_end": 13401,
+    "source_sha256": "30a460681c697b5248bb3b2db5f2dc224599ea0891ab2c9ab6378001402b3deb",
+    "global_id": "9b38e19bb53b0878/seg_000045/preview",
+    "product": "preview",
+    "file": "previews/seg_000045.png",
+    "sha256": "3a73ff3c4958b8d90d86fda4a82a0e6117fe8d3cb5f4e974c3d225750ea826de",
+    "params": {
+      "width": 400,
+      "height": 600
+    }
+  }
+]

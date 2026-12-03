@@ -1,7 +1,10 @@
 {
   "type": "Feature",
   "stac_version": "1.1.0",
-  "stac_extensions": [],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://raw.githubusercontent.com/DAI-Research-LAB/sss_pipeline/v1.2.0/schema/sss-extension.json"
+  ],
   "id": "seg_000077",
   "geometry": {
     "type": "LineString",
@@ -125,6 +128,8 @@
     "sss:length_m": 59.527,
     "sss:source_sha256": "eff306153151a11908a91fdd669b0c4f22133892833f0b6abcd9c319d6d77c7d",
     "sss:ingestion_class": "standard",
+    "sss:run_id": "0a68ef0f48c83ad9",
+    "sss:global_id": "0a68ef0f48c83ad9/seg_000077",
     "start_datetime": "2005-07-01T05:51:54.020000Z",
     "end_datetime": "2005-07-01T05:52:18.360000Z",
     "datetime": null
@@ -167,6 +172,7 @@
       "sss:fusion": "rms",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/rms_flat",
       "roles": [
         "visual"
       ]
@@ -178,6 +184,7 @@
       "sss:fusion": "rms",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/rms_flat",
       "roles": [
         "data"
       ]
@@ -189,6 +196,7 @@
       "sss:fusion": "mean",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/mean_flat",
       "roles": [
         "visual"
       ]
@@ -200,6 +208,7 @@
       "sss:fusion": "mean",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/mean_flat",
       "roles": [
         "data"
       ]
@@ -211,6 +220,7 @@
       "sss:fusion": "distance",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/distance_flat",
       "roles": [
         "visual"
       ]
@@ -222,6 +232,7 @@
       "sss:fusion": "distance",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/distance_flat",
       "roles": [
         "data"
       ]
@@ -233,6 +244,7 @@
       "sss:fusion": "max",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/max_flat",
       "roles": [
         "visual"
       ]
@@ -244,6 +256,7 @@
       "sss:fusion": "max",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/max_flat",
       "roles": [
         "data"
       ]
@@ -255,6 +268,7 @@
       "sss:fusion": "rms",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/rms_none",
       "roles": [
         "visual"
       ]
@@ -266,6 +280,7 @@
       "sss:fusion": "rms",
       "sss:pixel_m": 0.25,
       "sss:range_m": 99.80928039550781,
+      "sss:global_id": "0a68ef0f48c83ad9/seg_000077/rms_none",
       "roles": [
         "data"
       ]

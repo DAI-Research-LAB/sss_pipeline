@@ -1,11 +1,14 @@
 [
   {
     "segment_id": "seg_000000",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 0,
     "ping_end": 568,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000000/preview",
     "product": "preview",
     "file": "previews/seg_000000.png",
+    "sha256": "ae088aeb5fefedde1cc7a3b36df2644120bf9ca1469ee5226fcf17ec46f937a5",
     "params": {
       "width": 400,
       "height": 600
@@ -13,11 +16,14 @@
   },
   {
     "segment_id": "seg_000001",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 569,
     "ping_end": 1138,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000001/preview",
     "product": "preview",
     "file": "previews/seg_000001.png",
+    "sha256": "c748315c2b8d6724579a9eb3ccdefa3b19f99a349be248fbb1a3c725730b0be2",
     "params": {
       "width": 400,
       "height": 600
@@ -25,11 +31,14 @@
   },
   {
     "segment_id": "seg_000002",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 1139,
     "ping_end": 1709,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000002/preview",
     "product": "preview",
     "file": "previews/seg_000002.png",
+    "sha256": "ffb851d8e028de1e123534a6450e504876335af36f1d0cfdcf70fc30aacc11a4",
     "params": {
       "width": 400,
       "height": 600
@@ -37,11 +46,14 @@
   },
   {
     "segment_id": "seg_000003",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 1710,
     "ping_end": 2277,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000003/preview",
     "product": "preview",
     "file": "previews/seg_000003.png",
+    "sha256": "31689d77201825ff9327bb8e3117a75b29c4c22e1e2d58d559e43ded18b17ea9",
     "params": {
       "width": 400,
       "height": 600
@@ -49,11 +61,14 @@
   },
   {
     "segment_id": "seg_000004",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 2278,
     "ping_end": 2837,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000004/preview",
     "product": "preview",
     "file": "previews/seg_000004.png",
+    "sha256": "5725abd29027086e85bd0bb4adbee85561a4bb958b4aef90d85fcca043b4b252",
     "params": {
       "width": 400,
       "height": 600
@@ -61,11 +76,14 @@
   },
   {
     "segment_id": "seg_000005",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 2838,
     "ping_end": 3407,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000005/preview",
     "product": "preview",
     "file": "previews/seg_000005.png",
+    "sha256": "9efcbe69b98c424b983578534bb1dfa17451ada5a397050dbd5d308ca4cec7a8",
     "params": {
       "width": 400,
       "height": 600
@@ -73,11 +91,14 @@
   },
   {
     "segment_id": "seg_000006",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 3408,
     "ping_end": 3976,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000006/preview",
     "product": "preview",
     "file": "previews/seg_000006.png",
+    "sha256": "f2f92cf769decec234157d8487a9491f6c0907365f7c4413dee155932e7bf34b",
     "params": {
       "width": 400,
       "height": 600
@@ -85,11 +106,14 @@
   },
   {
     "segment_id": "seg_000007",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 3977,
     "ping_end": 4545,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000007/preview",
     "product": "preview",
     "file": "previews/seg_000007.png",
+    "sha256": "97d2c0f70c4f3ebbdd7031711260a8574ac19683294bc8c4011e1de6ff41d8c5",
     "params": {
       "width": 400,
       "height": 600
@@ -97,11 +121,14 @@
   },
   {
     "segment_id": "seg_000008",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 4546,
     "ping_end": 5105,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000008/preview",
     "product": "preview",
     "file": "previews/seg_000008.png",
+    "sha256": "1680ae433d2e1dd5d1f8792fb55afc1cdee2193c11de6612553fe260be8171e7",
     "params": {
       "width": 400,
       "height": 600
@@ -109,11 +136,14 @@
   },
   {
     "segment_id": "seg_000009",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 5106,
     "ping_end": 5663,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000009/preview",
     "product": "preview",
     "file": "previews/seg_000009.png",
+    "sha256": "c540915cbef1bf16f5e3a5ac16bb30c365549c5cf415fdbdb00132851375d7f7",
     "params": {
       "width": 400,
       "height": 600
@@ -121,11 +151,14 @@
   },
   {
     "segment_id": "seg_000010",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 5664,
     "ping_end": 6222,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000010/preview",
     "product": "preview",
     "file": "previews/seg_000010.png",
+    "sha256": "c1eaa2ae5da89dd60e083a56f1cb320c1afe93e170ac928d76a689e2b752257f",
     "params": {
       "width": 400,
       "height": 600
@@ -133,11 +166,14 @@
   },
   {
     "segment_id": "seg_000011",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 6223,
     "ping_end": 6780,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000011/preview",
     "product": "preview",
     "file": "previews/seg_000011.png",
+    "sha256": "286cc0166e2614e301b89daed86e8f86b543b07d53e26851955a8c6ef13b14eb",
     "params": {
       "width": 400,
       "height": 600
@@ -145,11 +181,14 @@
   },
   {
     "segment_id": "seg_000012",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 6781,
     "ping_end": 7327,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000012/preview",
     "product": "preview",
     "file": "previews/seg_000012.png",
+    "sha256": "e1d4addec2014c6e32d45cf15ca72c1611e797c799fd0732ae68d9569898cd7e",
     "params": {
       "width": 400,
       "height": 600
@@ -157,11 +196,14 @@
   },
   {
     "segment_id": "seg_000013",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 7328,
     "ping_end": 7879,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000013/preview",
     "product": "preview",
     "file": "previews/seg_000013.png",
+    "sha256": "59cd5899ac7200d7085d7605fdcd53eaf06e24017bf5eb782b04a70eef7f769d",
     "params": {
       "width": 400,
       "height": 600
@@ -169,11 +211,14 @@
   },
   {
     "segment_id": "seg_000014",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 7880,
     "ping_end": 8438,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000014/preview",
     "product": "preview",
     "file": "previews/seg_000014.png",
+    "sha256": "e8b35e81ad2cfaf31091c8b2b6144ef31695c19850d4c4715942595ffc287a24",
     "params": {
       "width": 400,
       "height": 600
@@ -181,11 +226,14 @@
   },
   {
     "segment_id": "seg_000015",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 8439,
     "ping_end": 9180,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000015/preview",
     "product": "preview",
     "file": "previews/seg_000015.png",
+    "sha256": "be5bb8699614fe03de03009e37e6d4d23a3cdc4cebff8905005dd3732bc8a0c6",
     "params": {
       "width": 400,
       "height": 600
@@ -193,11 +241,14 @@
   },
   {
     "segment_id": "seg_000016",
+    "run_id": "099a77c7692df7cc",
     "ping_start": 9181,
     "ping_end": 9519,
     "source_sha256": "e47341e712a9fa847c8570788f077f74c8c8c8668d59603b0db363e0e9e71cad",
+    "global_id": "099a77c7692df7cc/seg_000016/preview",
     "product": "preview",
     "file": "previews/seg_000016.png",
+    "sha256": "0bce17df8c94de407ecf50302f37071dba5724f790a48f5cbbfea7e007bc6dc2",
     "params": {
       "width": 400,
       "height": 600
